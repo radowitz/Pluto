@@ -36,9 +36,9 @@
     <display-name>FOX Weather</display-name>
     <icon src="https://images.pluto.tv/channels/640a68880e884c0009979cc2/colorLogoPNG_1779087602438.png" />
   </channel>
-  <channel id="pluto-628c274a02000400070a3ae4">
-    <display-name>WeatherNation Raleigh-Durham</display-name>
-    <icon src="https://images.pluto.tv/channels/628c274a02000400070a3ae4/colorLogoPNG.png" />
+  <channel id="pluto-5bdce04659ee03633e758130">
+    <display-name>WeatherNation</display-name>
+    <icon src="https://images.pluto.tv/channels/5bdce04659ee03633e758130/colorLogoPNG.png" />
   </channel>
   <channel id="pluto-65d92a8c8b24c80008e285c0">
     <display-name>BBC News</display-name>
@@ -220,10 +220,6 @@
     <display-name>Dog Whisperer with Cesar Millan</display-name>
     <icon src="https://images.pluto.tv/channels/664fd48894d5580008e45e7c/colorLogoPNG.png" />
   </channel>
-  <channel id="pluto-632b642933a6280007aaf265">
-    <display-name>WSB Atlanta</display-name>
-    <icon src="https://images.pluto.tv/channels/632b642933a6280007aaf265/colorLogoPNG.png" />
-  </channel>
   <channel id="pluto-60f75919718aed0007250d7a">
     <display-name>CBS News Baltimore</display-name>
     <icon src="https://images.pluto.tv/channels/60f75919718aed0007250d7a/colorLogoPNG_1796630440046.png" />
@@ -235,10 +231,6 @@
   <channel id="pluto-5eb1af2ad345340008fccd1e">
     <display-name>CBS News Boston</display-name>
     <icon src="https://images.pluto.tv/channels/5eb1af2ad345340008fccd1e/colorLogoPNG.png" />
-  </channel>
-  <channel id="pluto-632b648c08cd050007d94114">
-    <display-name>WSOC Charlotte</display-name>
-    <icon src="https://images.pluto.tv/channels/632b648c08cd050007d94114/colorLogoPNG.png" />
   </channel>
   <channel id="pluto-5eb1aeb2fd4b8a00076c2047">
     <display-name>CBS News Chicago</display-name>
@@ -272,10 +264,6 @@
     <display-name>News 12 New York</display-name>
     <icon src="https://images.pluto.tv/channels/5fff49cfb5cd4f0007c2b0dc/colorLogoPNG.png" />
   </channel>
-  <channel id="pluto-632b6233822bbc000748fd81">
-    <display-name>WFTV Orlando</display-name>
-    <icon src="https://images.pluto.tv/channels/632b6233822bbc000748fd81/colorLogoPNG.png" />
-  </channel>
   <channel id="pluto-5eb1b05ea168cc000767ba67">
     <display-name>CBS News Philadelphia</display-name>
     <icon src="https://images.pluto.tv/channels/5eb1b05ea168cc000767ba67/colorLogoPNG.png" />
@@ -292,18 +280,6 @@
     <display-name>CBS News Texas</display-name>
     <icon src="https://images.pluto.tv/channels/5eceb0d4065c240007688ec6/colorLogoPNG.png" />
   </channel>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5a6b92f6e22a617379789618">
-    <title lang="en">Face the Nation</title>
-    <desc lang="en">Margaret Brennan hosts news interviews with distinguished national and foreign figures, offering insight and analysis on the top issues of the day.</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5a6b92f6e22a617379789618">
-    <title lang="en">60 Minutes</title>
-    <desc lang="en">Newsmagazine with features focusing on people, and events in the news and behind the headlines.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5a6b92f6e22a617379789618">
-    <title lang="en">60 Minutes</title>
-    <desc lang="en">Newsmagazine with features focusing on people, and events in the news and behind the headlines.</desc>
-  </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5a6b92f6e22a617379789618">
     <title lang="en">60 Minutes</title>
     <desc lang="en">Newsmagazine with features focusing on people, and events in the news and behind the headlines.</desc>
@@ -320,15 +296,21 @@
     <title lang="en">60 Minutes</title>
     <desc lang="en">Newsmagazine with features focusing on people, and events in the news and behind the headlines.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5df97894467dfa00091c873c">
-    <title lang="en">Dateline NBC</title>
-    <sub-title lang="en">Collision</sub-title>
-    <desc lang="en">The battle between a wife and a mistress for one man's heart leads to a deadly car chase.</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-5a6b92f6e22a617379789618">
+    <title lang="en">CBS Weekend News</title>
+    <desc lang="en">The latest world and national news.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="pluto-5df97894467dfa00091c873c">
-    <title lang="en">Dateline NBC</title>
-    <sub-title lang="en">Double Lives</sub-title>
-    <desc lang="en">The investigation into the disappearance of a mother of three in Colorado reveals she was living a double life.</desc>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-5a6b92f6e22a617379789618">
+    <title lang="en">CBS Weekend News</title>
+    <desc lang="en">The latest world and national news.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5a6b92f6e22a617379789618">
+    <title lang="en">60 Minutes</title>
+    <desc lang="en">Newsmagazine with features focusing on people, and events in the news and behind the headlines.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5a6b92f6e22a617379789618">
+    <title lang="en">Face the Nation</title>
+    <desc lang="en">Margaret Brennan hosts news interviews with distinguished national and foreign figures, offering insight and analysis on the top issues of the day.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5df97894467dfa00091c873c">
     <title lang="en">Dateline NBC</title>
@@ -354,18 +336,18 @@
     <title lang="en">Meet the Press</title>
     <desc lang="en">Sen. Tim Scott (R-S.C.); Sen. Tina Smith (D-Minn.); Rep. Thomas Massie (R-Ky.); roundtable discussion with Adrienne Elrod, Jonathan Martin and Marc Short.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-6508be683a0d700008c534e4">
-    <title lang="en">ABC News Live Weekend: Sunday</title>
-    <desc lang="en">Breaking news coverage and live video.</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-5df97894467dfa00091c873c">
+    <title lang="en">NBC Nightly News With Tom Llamas</title>
+    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-6508be683a0d700008c534e4">
-    <title lang="en">ABC News Live Weekend</title>
-    <desc lang="en">Breaking news coverage and live video.</desc>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-5df97894467dfa00091c873c">
+    <title lang="en">NBC Nightly News With Tom Llamas</title>
+    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="pluto-6508be683a0d700008c534e4">
-    <title lang="en">20/20</title>
-    <sub-title lang="en">Don't Come Looking for Me</sub-title>
-    <desc lang="en">The mysterious disappearance of a woman in Oklahoma opens the door to a disturbing trail of crimes, including one involving a mysterious homemade poison.</desc>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="pluto-5df97894467dfa00091c873c">
+    <title lang="en">Dateline NBC</title>
+    <sub-title lang="en">Death Trap</sub-title>
+    <desc lang="en">The sister of a man who died after robbing a bank when a bomb that was placed around his neck detonated talks about the case.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-6508be683a0d700008c534e4">
     <title lang="en">Not Guilty, Yet Sentenced to Life</title>
@@ -384,17 +366,21 @@
     <sub-title lang="en">Don't Come Looking for Me</sub-title>
     <desc lang="en">The mysterious disappearance of a woman in Oklahoma opens the door to a disturbing trail of crimes, including one involving a mysterious homemade poison.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5421f71da6af422839419cb3">
-    <title lang="en">Headlines from CNN</title>
-    <desc lang="en">The most trusted name in news keeps you informed on the latest headlines from around the world.</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-6508be683a0d700008c534e4">
+    <title lang="en">ABC World News Tonight With David Muir</title>
+    <desc lang="en">Delivering the news that matters most.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5421f71da6af422839419cb3">
-    <title lang="en">Headlines from CNN</title>
-    <desc lang="en">The most trusted name in news keeps you informed on the latest headlines from around the world.</desc>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-6508be683a0d700008c534e4">
+    <title lang="en">ABC World News Tonight With David Muir</title>
+    <desc lang="en">Delivering the news that matters most.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5421f71da6af422839419cb3">
-    <title lang="en">Headlines from CNN</title>
-    <desc lang="en">The most trusted name in news keeps you informed on the latest headlines from around the world.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-6508be683a0d700008c534e4">
+    <title lang="en">The Beauty Queen Killer: 9 Days of Terror</title>
+    <desc lang="en">ABC News Live is ABC News’ award-winning 24/7 streaming news channel with live coverage as news breaks, up-to- the-minute reports, powerful interviews and special features produced by world-class storytellers.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-6508be683a0d700008c534e4">
+    <title lang="en">The Beauty Queen Killer: 9 Days of Terror</title>
+    <desc lang="en">ABC News Live is ABC News’ award-winning 24/7 streaming news channel with live coverage as news breaks, up-to- the-minute reports, powerful interviews and special features produced by world-class storytellers.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5421f71da6af422839419cb3">
     <title lang="en">Headlines from CNN</title>
@@ -412,9 +398,17 @@
     <title lang="en">Headlines from CNN</title>
     <desc lang="en">The most trusted name in news keeps you informed on the latest headlines from around the world.</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220230000 +0000" channel="pluto-63d025db4e83e700086eaa96">
-    <title lang="en">LiveNOW from FOX</title>
-    <desc lang="en">Always LIVE, 24/7; raw &amp; unfiltered breaking news, live events and stories from across the nation.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5421f71da6af422839419cb3">
+    <title lang="en">Headlines from CNN</title>
+    <desc lang="en">The most trusted name in news keeps you informed on the latest headlines from around the world.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5421f71da6af422839419cb3">
+    <title lang="en">Headlines from CNN</title>
+    <desc lang="en">The most trusted name in news keeps you informed on the latest headlines from around the world.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5421f71da6af422839419cb3">
+    <title lang="en">Headlines from CNN</title>
+    <desc lang="en">The most trusted name in news keeps you informed on the latest headlines from around the world.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221030000 +0000" channel="pluto-63d025db4e83e700086eaa96">
     <title lang="en">LiveNOW from FOX</title>
@@ -424,21 +418,9 @@
     <title lang="en">LiveNOW from FOX</title>
     <desc lang="en">Always LIVE, 24/7; raw &amp; unfiltered breaking news, live events and stories from across the nation.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-55b179af994403942f3061d6">
-    <title lang="en">Rob Schmitt This Week</title>
-    <desc lang="en">Rob Schmitt wraps up all the latest news and opinion and sets the stage for tomorrow.</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-55b179af994403942f3061d6">
-    <title lang="en">Newsmax News In-Depth</title>
-    <desc lang="en">Bianca de la Garza looks at the big stories of the week, politics, policy, the economy and much more.</desc>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-55b179af994403942f3061d6">
-    <title lang="en">The Freedom File: Judge Napolitano</title>
-    <desc lang="en">Judge Napolitano provides commentary on current events, drawing on his expertise in constitutional law to protect individual freedoms.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-55b179af994403942f3061d6">
-    <title lang="en">Carl Higbie This Week</title>
-    <desc lang="en">Carl Higbie gives common-sense news analysis, exposes government and media bias, as he fights for American values.</desc>
+  <programme start="20261221070000 +0000" stop="20261221110000 +0000" channel="pluto-63d025db4e83e700086eaa96">
+    <title lang="en">LiveNOW from FOX</title>
+    <desc lang="en">Always LIVE, 24/7; raw &amp; unfiltered breaking news, live events and stories from across the nation.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-55b179af994403942f3061d6">
     <title lang="en">The Record with Greta Van Susteren Weekly</title>
@@ -456,17 +438,22 @@
     <title lang="en">Israel Now</title>
     <desc lang="en">News from Israel featuring interviews with Israeli officials, religious leaders, local entrepreneurs and others; travel features include history and cuisines.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5d695f7db53adf96b78e7ce3">
-    <title lang="en">The Great American Holiday Cookie Swap</title>
-    <desc lang="en">Today showcases holiday cookie recipes made by chefs representing all 50 states (plus Washington, D.C. and Puerto Rico).</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-55b179af994403942f3061d6">
+    <title lang="en">The Freedom File: Judge Napolitano</title>
+    <desc lang="en">Judge Napolitano provides commentary on current events, drawing on his expertise in constitutional law to protect individual freedoms.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5d695f7db53adf96b78e7ce3">
-    <title lang="en">The Great American Holiday Cookie Swap</title>
-    <desc lang="en">Today showcases holiday cookie recipes made by chefs representing all 50 states (plus Washington, D.C. and Puerto Rico).</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-55b179af994403942f3061d6">
+    <title lang="en">David Harris Jr. The Pulse Weekly</title>
+    <desc lang="en">David Harris Jr. delivers hard-hitting analysis and opinion of the latest news and events.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5d695f7db53adf96b78e7ce3">
-    <title lang="en">The Great American Holiday Cookie Swap</title>
-    <desc lang="en">Today showcases holiday cookie recipes made by chefs representing all 50 states (plus Washington, D.C. and Puerto Rico).</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-55b179af994403942f3061d6">
+    <title lang="en">The Dean Martin Celebrity Roast: Joan Collins</title>
+    <desc lang="en">Dean Martin hosts a celebrity roast of actress Joan Collins.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-55b179af994403942f3061d6">
+    <title lang="en">Caught on Bodycam</title>
+    <sub-title lang="en">Reasons to Go Sober</sub-title>
+    <desc lang="en">Follow law enforcement officers as they respond to alcohol-related incidents, ranging from DUIs to alcohol-fueled altercations and accidents.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5d695f7db53adf96b78e7ce3">
     <title lang="en">The Great American Holiday Cookie Swap</title>
@@ -484,33 +471,17 @@
     <title lang="en">The Great American Holiday Cookie Swap</title>
     <desc lang="en">Today showcases holiday cookie recipes made by chefs representing all 50 states (plus Washington, D.C. and Puerto Rico).</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
-    <title lang="en">World's Funniest Videos: Top 10 Countdown</title>
-    <sub-title lang="en">Water Water Everywhere</sub-title>
-    <desc lang="en">Featuring unfortunate people in sidesplitting situations.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5d695f7db53adf96b78e7ce3">
+    <title lang="en">The Great American Holiday Cookie Swap</title>
+    <desc lang="en">Today showcases holiday cookie recipes made by chefs representing all 50 states (plus Washington, D.C. and Puerto Rico).</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
-    <title lang="en">Top 10 Countdown</title>
-    <sub-title lang="en">Now, That's Just Mean</sub-title>
-    <desc lang="en">Watching some hilarious fails; some pranks go awry; learning how to handle a telemarketer with the help of some outspoken toddlers.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5d695f7db53adf96b78e7ce3">
+    <title lang="en">The Great American Holiday Cookie Swap</title>
+    <desc lang="en">Today showcases holiday cookie recipes made by chefs representing all 50 states (plus Washington, D.C. and Puerto Rico).</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
-    <title lang="en">Top 10 Countdown</title>
-    <sub-title lang="en">An Animal Got a Little Too Up Close and Personal</sub-title>
-    <desc lang="en">Join our avian friends and catch some guilty dogs in the act!</desc>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
-    <title lang="en">Top 10 Countdown</title>
-    <sub-title lang="en">You Blamed It on Somebody Else</sub-title>
-    <desc lang="en">Finding out why the world isn't always fair; mother nature fights back with hilarious consequences; meeting a stubborn little gum chewer.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
-    <title lang="en">Caught On... Clips</title>
-    <desc lang="en">Don't miss the wildest, wackiest and most jaw-dropping videos from dangerous severe weather to heart-stopping close calls to adorable animal antics — all caught on video.</desc>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
-    <title lang="en">Caught On... Clips</title>
-    <desc lang="en">Don't miss the wildest, wackiest and most jaw-dropping videos from dangerous severe weather to heart-stopping close calls to adorable animal antics — all caught on video.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5d695f7db53adf96b78e7ce3">
+    <title lang="en">The Great American Holiday Cookie Swap</title>
+    <desc lang="en">Today showcases holiday cookie recipes made by chefs representing all 50 states (plus Washington, D.C. and Puerto Rico).</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
     <title lang="en">Caught On... Clips</title>
@@ -545,9 +516,29 @@
     <sub-title lang="en">The Bite Was Worse Than the Bark</sub-title>
     <desc lang="en">Witness some canine craziness, animals living their best lives and what happens when you combine Aunt Donna, a pig and a potato.</desc>
   </programme>
-  <programme start="20261220170000 +0000" stop="20261220210000 +0000" channel="pluto-640a68880e884c0009979cc2">
-    <title lang="en">FOX Weather Live Weekend</title>
-    <desc lang="en">Make the most of your weekend plans with all the latest forecasts from fox weather; get a jump start on your week with all the latest weather news and what to expect in weather.</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
+    <title lang="en">World's Funniest Videos: Top 10 Countdown</title>
+    <sub-title lang="en">Savor Every Moment</sub-title>
+    <desc lang="en">No matter how often he messes up, dad means well; learning that it's always better to tell the truth.</desc>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
+    <title lang="en">In The Shadows With Jason Bellini</title>
+    <sub-title lang="en">Chernobyl - The Second Fallout</sub-title>
+    <desc lang="en">Forty years after the world's nuclear disaster, correspondent Jason Bellini enters the Chernobyl Exclusion Zone to see how climate-driven wildfires, radioactive forests and the impacts of war now threaten the most remarkable recovery on Earth.</desc>
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
+    <title lang="en">In The Shadows With Jason Bellini</title>
+    <sub-title lang="en">Stolen Orphans, Stolen Time</sub-title>
+    <desc lang="en">Bellini goes inside Ukraine's war room for its missing children, nearly five years after he began following Ukrainian orphans taken by Russia, revealing where some ended up and how others came of age on opposite sides of the war.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
+    <title lang="en">The National Report</title>
+    <desc lang="en">Join Scripps News journalists for fast-paced headlines and stories from across America.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-5459795fc9f133a519bc0bef">
+    <title lang="en">In The Shadows With Jason Bellini</title>
+    <sub-title lang="en">Chernobyl - The Second Fallout</sub-title>
+    <desc lang="en">Forty years after the world's nuclear disaster, correspondent Jason Bellini enters the Chernobyl Exclusion Zone to see how climate-driven wildfires, radioactive forests and the impacts of war now threaten the most remarkable recovery on Earth.</desc>
   </programme>
   <programme start="20261220210000 +0000" stop="20261221010000 +0000" channel="pluto-640a68880e884c0009979cc2">
     <title lang="en">FOX Weather Live Weekend</title>
@@ -562,42 +553,35 @@
     <title lang="en">Fox Nation: PARK'D - Shenandoah / Mammoth Cave</title>
     <desc lang="en">Host Abby Hornacek takes us on a first-person exploration of some of America's most beautiful national treasures. On this episode, Abby hikes through the beautiful Shenandoah National Park, and goes underground to explore the stunning Mammoth Cave.</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="pluto-628c274a02000400070a3ae4">
-    <title lang="en">WeatherNation Raleigh-Durham</title>
-    <sub-title lang="en">Top Weather News Regional Forecasts Live Severe Coverage and local Raleigh-Durham weather</sub-title>
-    <desc lang="en">Live weather updates every hour, regional forecasts, and your local Raleigh-Durham weather on the 7.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-640a68880e884c0009979cc2">
+    <title lang="en">Park'd Places</title>
+    <sub-title lang="en">Olympic National Park</sub-title>
+    <desc lang="en">Join Abby Hornacek as she explores America's beautiful national treasures and deep dives into her Park'd adventures.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="pluto-628c274a02000400070a3ae4">
-    <title lang="en">WeatherNation Raleigh-Durham</title>
-    <sub-title lang="en">Top Weather News Regional Forecasts Live Severe Coverage and local Raleigh-Durham weather</sub-title>
-    <desc lang="en">Live weather updates every hour, regional forecasts, and your local Raleigh-Durham weather on the 7.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-640a68880e884c0009979cc2">
+    <title lang="en">Fox Nation: PARK'D - Shenandoah / Mammoth Cave</title>
+    <desc lang="en">Host Abby Hornacek takes us on a first-person exploration of some of America's most beautiful national treasures. On this episode, Abby hikes through the beautiful Shenandoah National Park, and goes underground to explore the stunning Mammoth Cave.</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="pluto-628c274a02000400070a3ae4">
-    <title lang="en">WeatherNation Raleigh-Durham</title>
-    <sub-title lang="en">Top Weather News Regional Forecasts Live Severe Coverage and local Raleigh-Durham weather</sub-title>
-    <desc lang="en">Live weather updates every hour, regional forecasts, and your local Raleigh-Durham weather on the 7.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-640a68880e884c0009979cc2">
+    <title lang="en">Park'd Places</title>
+    <sub-title lang="en">Olympic National Park</sub-title>
+    <desc lang="en">Join Abby Hornacek as she explores America's beautiful national treasures and deep dives into her Park'd adventures.</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="pluto-628c274a02000400070a3ae4">
-    <title lang="en">WeatherNation Raleigh-Durham</title>
-    <sub-title lang="en">Top Weather News Regional Forecasts Live Severe Coverage and local Raleigh-Durham weather</sub-title>
-    <desc lang="en">Live weather updates every hour, regional forecasts, and your local Raleigh-Durham weather on the 7.</desc>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="pluto-5bdce04659ee03633e758130">
+    <title lang="en">Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather</title>
+    <desc lang="en">Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+  <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="pluto-5bdce04659ee03633e758130">
+    <title lang="en">Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather</title>
+    <desc lang="en">Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
-    <title lang="en">China's Greatest Treasures</title>
-    <sub-title lang="en">The Art of the Dragon</sub-title>
-    <desc lang="en">Dragon is the ultimate symbol of China; people call themselves its descendants; unlike Western myths where dragons are monsters, in China they are life-giving, beneficent and auspicious beings.</desc>
+  <programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="pluto-5bdce04659ee03633e758130">
+    <title lang="en">Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather</title>
+    <desc lang="en">Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+  <programme start="20261221050000 +0000" stop="20261221070000 +0000" channel="pluto-5bdce04659ee03633e758130">
+    <title lang="en">Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather</title>
+    <desc lang="en">Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
     <title lang="en">BBC News</title>
@@ -628,29 +612,41 @@
     <title lang="en">Newsday</title>
     <desc lang="en">International news from London and Singapore.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-55b285cd2665de274553d66f">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A look at the latest local and international news, financial updates, top sporting headlines, and weather summaries.</desc>
+  <programme start="20261221023000 +0000" stop="20261221024500 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">Business Today</title>
+    <desc lang="en">Bringing the relevant business news and up-to-date informed analysis from Singapore and around the world.</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-55b285cd2665de274553d66f">
-    <title lang="en">UK Tonight Highlights</title>
-    <desc lang="en">A compilation of interviews from 'UK Tonight' that highlight various social issues and discuss their possible solutions.</desc>
+  <programme start="20261221024500 +0000" stop="20261221030000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">BBC Sport</title>
+    <desc lang="en">Coverage, commentary highlights and more from the world's biggest sporting events.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-55b285cd2665de274553d66f">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A look at the latest local and international news, financial updates, top sporting headlines, and weather summaries.</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">Newsday</title>
+    <desc lang="en">International news from London and Singapore.</desc>
   </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-55b285cd2665de274553d66f">
-    <title lang="en">The World with Yalda Hakim</title>
-    <desc lang="en">Yalda Hakim covers the biggest news stories from around the world with eyewitness reports, interviews, and expert analysis.</desc>
+  <programme start="20261221033000 +0000" stop="20261221034500 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">Business Today</title>
+    <desc lang="en">Bringing the relevant business news and up-to-date informed analysis from Singapore and around the world.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="pluto-55b285cd2665de274553d66f">
-    <title lang="en">The Wrap With Gillian Joseph</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
+  <programme start="20261221034500 +0000" stop="20261221040000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">BBC Sport</title>
+    <desc lang="en">Coverage, commentary highlights and more from the world's biggest sporting events.</desc>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="pluto-55b285cd2665de274553d66f">
-    <title lang="en">The Wrap With Gillian Joseph</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">Newsday</title>
+    <desc lang="en">International news from London and Singapore.</desc>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221044500 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">Business Today</title>
+    <desc lang="en">Bringing the relevant business news and up-to-date informed analysis from Singapore and around the world.</desc>
+  </programme>
+  <programme start="20261221044500 +0000" stop="20261221050000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">BBC Sport</title>
+    <desc lang="en">Coverage, commentary highlights and more from the world's biggest sporting events.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-65d92a8c8b24c80008e285c0">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-55b285cd2665de274553d66f">
     <title lang="en">The Wrap With Gillian Joseph</title>
@@ -672,27 +668,17 @@
     <title lang="en">Sky News</title>
     <desc lang="en">A look at the latest local and international news, financial updates, top sporting headlines, and weather summaries.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-54ff7ba69222cb1c2624c584">
-    <title lang="en">Bloomberg Originals</title>
-    <desc lang="en">Experts offer bold takes on some of today's most important topics and cover stories and investigations at the intersection of business and culture.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-55b285cd2665de274553d66f">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A look at the latest local and international news, financial updates, top sporting headlines, and weather summaries.</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-54ff7ba69222cb1c2624c584">
-    <title lang="en">The Mishal Husain Show</title>
-    <sub-title lang="en">George Yeo and Kishore Mahbubani in conversation with Mishal Husain in Singapore</sub-title>
-    <desc lang="en">George Yeo and Kishore Mahbubani in conversation with Mishal Husain in Singapore.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-55b285cd2665de274553d66f">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A look at the latest local and international news, financial updates, top sporting headlines, and weather summaries.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-54ff7ba69222cb1c2624c584">
-    <title lang="en">The Mishal Husain Show</title>
-    <sub-title lang="en">Margaret MacMillan</sub-title>
-    <desc lang="en">Mishal Husain dives into a thought-provoking conversation with eminent Canadian historian Margaret MacMillan.</desc>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-54ff7ba69222cb1c2624c584">
-    <title lang="en">Businessweek Convenes: A Frank Conversation on AI &amp; Hollywood</title>
-    <desc lang="en">At Bloomberg Screentime, Hollywood leaders analyze artificial intelligence's impact on entertainment, examining creative workflows, job displacement, evolving business models and IP rights.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-54ff7ba69222cb1c2624c584">
-    <title lang="en">Bloomberg Wall Street Week</title>
-    <desc lang="en">A weekly program telling the stories of capitalism from around the world, David Westin in New York hosts.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-55b285cd2665de274553d66f">
+    <title lang="en">Sky News</title>
+    <desc lang="en">A look at the latest local and international news, financial updates, top sporting headlines, and weather summaries.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="pluto-54ff7ba69222cb1c2624c584">
     <title lang="en">Bloomberg The Asia Trade</title>
@@ -702,17 +688,13 @@
     <title lang="en">Bloomberg: The China Show</title>
     <desc lang="en">From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors insight into the world's second-biggest economy, delivering in-depth discussions with newsmakers.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5e46fba0c43b0d00096e5ac1">
-    <title lang="en">The John Doyle Show</title>
-    <desc lang="en">News &amp; entertainment for people who love America.</desc>
+  <programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="pluto-54ff7ba69222cb1c2624c584">
+    <title lang="en">Insight With Haslinda Amin</title>
+    <desc lang="en">The definitive guide for global news audiences to get the complete picture on the story of the day, through probing interviews and nuanced conversations.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5e46fba0c43b0d00096e5ac1">
-    <title lang="en">The Liz Wheeler Show</title>
-    <desc lang="en">Host Liz Wheeler distills the most complex issues of the day.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5e46fba0c43b0d00096e5ac1">
-    <title lang="en">Rufo &amp; Lomez</title>
-    <desc lang="en">News &amp; entertainment for people who love America.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-54ff7ba69222cb1c2624c584">
+    <title lang="en">Bloomberg Horizons Middle East &amp; Africa</title>
+    <desc lang="en">A spotlight on the fast-paced growth and major deals happening across the Middle East and Africa, linking the market drivers from overnight in the U.S. and across Asia into the region's trading day, with deep-dive analysis of the top businesses.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5e46fba0c43b0d00096e5ac1">
     <title lang="en">The Glenn Beck Podcast</title>
@@ -731,9 +713,17 @@
     <title lang="en">Relatable With Allie Beth Stuckey</title>
     <desc lang="en">The latest in culture, news, theology and politics from a Christian, conservative perspective.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="pluto-5e1f7da4bc7d740009831259">
-    <title lang="en">The War Room</title>
-    <desc lang="en">Steve Bannon and the team brings important news from around the world.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5e46fba0c43b0d00096e5ac1">
+    <title lang="en">Relatable With Allie Beth Stuckey</title>
+    <desc lang="en">The latest in culture, news, theology and politics from a Christian, conservative perspective.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5e46fba0c43b0d00096e5ac1">
+    <title lang="en">Fearless With Jason Whitlock</title>
+    <desc lang="en">Jason Whitlock and his cast of "Fearless Soldiers" protect the realm of common sense and challenge groupthink mandated by elites; the most fearless conversation at the cross-section of culture, faith, sports and comedy.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5e46fba0c43b0d00096e5ac1">
+    <title lang="en">Fearless With Jason Whitlock</title>
+    <desc lang="en">Jason Whitlock and his cast of "Fearless Soldiers" protect the realm of common sense and challenge groupthink mandated by elites; the most fearless conversation at the cross-section of culture, faith, sports and comedy.</desc>
   </programme>
   <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="pluto-5e1f7da4bc7d740009831259">
     <title lang="en">Cowboy Logic</title>
@@ -751,17 +741,17 @@
     <title lang="en">America's Top 10 With Wayne Allyn Root</title>
     <desc lang="en">Wayne countdowns the top stories of the week every American needs to know.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5e7cf6c7b156d500078c5f44">
-    <title lang="en">David Pollack Primetime</title>
-    <desc lang="en">David Pollack Primetime delivers a fact-driven breakdown of the day's biggest stories, going beyond the headlines to explain what's really happening and why it matters.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5e1f7da4bc7d740009831259">
+    <title lang="en">Media Exposed</title>
+    <desc lang="en">Media Exposed is a new weekly series.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5e7cf6c7b156d500078c5f44">
-    <title lang="en">Weekly Briefing</title>
-    <desc lang="en">Christina Bobb sits down with national leaders to discuss current events.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5e1f7da4bc7d740009831259">
+    <title lang="en">Check the News</title>
+    <desc lang="en">Jonathan Shuttlesworth gives hard hitting, no nonsense updates.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5e7cf6c7b156d500078c5f44">
-    <title lang="en">One America News</title>
-    <desc lang="en">The latest breaking national and international news.</desc>
+  <programme start="20261221050000 +0000" stop="20261221070000 +0000" channel="pluto-5e1f7da4bc7d740009831259">
+    <title lang="en">The War Room</title>
+    <desc lang="en">Steve Bannon and the team brings important news from around the world.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5e7cf6c7b156d500078c5f44">
     <title lang="en">Fine Point With Chanel Rion</title>
@@ -779,17 +769,17 @@
     <title lang="en">David Pollack Primetime</title>
     <desc lang="en">David Pollack Primetime delivers a fact-driven breakdown of the day's biggest stories, going beyond the headlines to explain what's really happening and why it matters.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-66a7f0a78561260008c177f2">
-    <title lang="en">Dennis &amp; Julie</title>
-    <desc lang="en">Exploring all aspects of life, particularly the crisis of American education.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5e7cf6c7b156d500078c5f44">
+    <title lang="en">After Hours with John Hines</title>
+    <desc lang="en">It seems every single day there's a year's worth of headlines; John Hines helps distinguish what's news from noise.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-66a7f0a78561260008c177f2">
-    <title lang="en">Timeless With Julie Hartman</title>
-    <desc lang="en">Julie explores her views on life, politics, and current events.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5e7cf6c7b156d500078c5f44">
+    <title lang="en">The Anchormen Show</title>
+    <desc lang="en">Matt Gaetz and Dan Ball bring their fiery "not safe for broadcast news" insight to "The Anchormen Show"; each week, they give their hot takes on culture and news.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-66a7f0a78561260008c177f2">
-    <title lang="en">Wilkow!</title>
-    <desc lang="en">Political analysis.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5e7cf6c7b156d500078c5f44">
+    <title lang="en">Fine Point With Chanel Rion</title>
+    <desc lang="en">Chanel Rion leads bold and uncensored discourse on Big Tech, Big Media, and Big Government. From thought leaders to world leaders, join Chanel as she pierces through the scripts, and reads between the lies. Weeknights on OAN.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-66a7f0a78561260008c177f2">
     <title lang="en">The Officer Tatum Show</title>
@@ -807,17 +797,13 @@
     <title lang="en">That Kevin Show With Kevin McCullough</title>
     <desc lang="en">Breaking news for the weekend.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5d486acc34ceb37d3c458a64">
-    <title lang="en">Crime Weekly</title>
-    <desc lang="en">After Ashley Flynn was killed at home, her husband blamed an intruder; but investigators uncovered a hidden life Ashley had begun questioning.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-66a7f0a78561260008c177f2">
+    <title lang="en">The Officer Tatum Show</title>
+    <desc lang="en">Brandon Tatum talks about politics, life and success.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5d486acc34ceb37d3c458a64">
-    <title lang="en">Crime Weekly</title>
-    <desc lang="en">After Ashley Flynn was killed at home, her husband blamed an intruder; but investigators uncovered a hidden life Ashley had begun questioning.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5d486acc34ceb37d3c458a64">
-    <title lang="en">Crime Weekly</title>
-    <desc lang="en">After Ashley Flynn was killed at home, her husband blamed an intruder; but investigators uncovered a hidden life Ashley had begun questioning.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-66a7f0a78561260008c177f2">
+    <title lang="en">O'Connor Tonight</title>
+    <desc lang="en">The daily news from Washington, D.C.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5d486acc34ceb37d3c458a64">
     <title lang="en">Brian Entin Investigates</title>
@@ -835,15 +821,17 @@
     <title lang="en">Keeping It Real W/jillian Michaels &amp; Tom Macdonald</title>
     <desc lang="en">The First is the new network for free speech and big ideas. The First is designed for conservative Americans, featuring intelligent analysis from hosts Dana Loesch, Buck Sexton, Jesse Kelly and other top talent.</desc>
   </programme>
-  <programme start="20261220194738 +0000" stop="20261220201414 +0000" channel="pluto-677d9adfa9a51b0008497fa0">
-    <title lang="en">UFC Fight Flashback</title>
-    <sub-title lang="en">Johnson vs Benavidez</sub-title>
-    <desc lang="en">Demetrious Johnson and Joseph Benavidez both had success as bantamweights before competing in the new flyweight division tournament. After winning their respective fights, the pair meet here to determine who will the first-ever UFC flyweight champion....</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5d486acc34ceb37d3c458a64">
+    <title lang="en">Keeping It Real With Jillian Michaels &amp; Glen Beck</title>
+    <desc lang="en">The First is the new network for free speech and big ideas. The First is designed for conservative Americans, featuring intelligent analysis from hosts Dana Loesch, Buck Sexton, Jesse Kelly and other top talent.</desc>
   </programme>
-  <programme start="20261220201414 +0000" stop="20261220212151 +0000" channel="pluto-677d9adfa9a51b0008497fa0">
-    <title lang="en">Ultimate Knockouts</title>
-    <sub-title lang="en">Ultimate Knockouts 1</sub-title>
-    <desc lang="en">Witness KO's by UFC greats past and present, including Tank Abbott, Tito Ortiz, Vitor Belfort and Pedro Rizzo.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5d486acc34ceb37d3c458a64">
+    <title lang="en">Bill O'Reilly: No Spin News</title>
+    <desc lang="en">Bill O'Reilly's No Spin News and Analysis. No Spin. Just Facts. Always looking out for you.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5d486acc34ceb37d3c458a64">
+    <title lang="en">Global Pandemic: A World At War</title>
+    <desc lang="en">The First is the new network for free speech and big ideas. The First is designed for conservative Americans, featuring intelligent analysis from hosts Dana Loesch, Buck Sexton, Jesse Kelly and other top talent.</desc>
   </programme>
   <programme start="20261220212151 +0000" stop="20261221004300 +0000" channel="pluto-677d9adfa9a51b0008497fa0">
     <title lang="en">GREATEST FINAL ROUND COMEBACKS IN UFC HISTORY</title>
@@ -858,6 +846,21 @@
     <title lang="en">Every Jiri Prochazka KNOCKOUT AND SUBMISSION</title>
     <desc lang="en">Watch Jiri Prochazka's amazing career where he had some iconic fights and finishes!</desc>
   </programme>
+  <programme start="20261221020809 +0000" stop="20261221031546 +0000" channel="pluto-677d9adfa9a51b0008497fa0">
+    <title lang="en">Ultimate Knockouts</title>
+    <sub-title lang="en">Ultimate Knockouts 1</sub-title>
+    <desc lang="en">Witness KO's by UFC greats past and present, including Tank Abbott, Tito Ortiz, Vitor Belfort and Pedro Rizzo.</desc>
+  </programme>
+  <programme start="20261221031546 +0000" stop="20261221045114 +0000" channel="pluto-677d9adfa9a51b0008497fa0">
+    <title lang="en">Ultimate Knockouts</title>
+    <sub-title lang="en">Ultimate Knockouts 1</sub-title>
+    <desc lang="en">Witness KO's by UFC greats past and present, including Tank Abbott, Tito Ortiz, Vitor Belfort and Pedro Rizzo.</desc>
+  </programme>
+  <programme start="20261221045114 +0000" stop="20261221072751 +0000" channel="pluto-677d9adfa9a51b0008497fa0">
+    <title lang="en">UFC Reloaded</title>
+    <sub-title lang="en">Alvarez vs McGregor</sub-title>
+    <desc lang="en">Conor McGregor tries to make history by holding two UFC titles simultaneously when he takes on Eddie Alvarez.</desc>
+  </programme>
   <programme start="20261220180000 +0000" stop="20261221000000 +0000" channel="pluto-5e9f2c05172a0f0007db4786">
     <title lang="en">HQ Gameday Scoreboard</title>
     <desc lang="en">Stick with HQ all weekend for in-game updates, postgame recaps and previews of upcoming matchups.</desc>
@@ -867,6 +870,10 @@
     <desc lang="en">You'll never miss a sports story if you leave this channel on. CBS Sports HQ is live 24/7 and is THE go-to source for up-to-the minute sports coverage, fantasy intel and betting advice. Stream it live every day, wherever you are.</desc>
   </programme>
   <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5e9f2c05172a0f0007db4786">
+    <title lang="en">Scoreboard Final</title>
+    <desc lang="en">CBS Sports HQ analysts break down the day's top stories and highlights.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221140000 +0000" channel="pluto-5e9f2c05172a0f0007db4786">
     <title lang="en">Scoreboard Final</title>
     <desc lang="en">CBS Sports HQ analysts break down the day's top stories and highlights.</desc>
   </programme>
@@ -881,24 +888,6 @@
   <programme start="20261221043000 +0000" stop="20261221080600 +0000" channel="pluto-5ced7d5df64be98e07ed47b6">
     <title lang="en">Weekly Game Recaps</title>
     <desc lang="en">Weekly highlight series featuring the biggest moments and best plays from every NFL game from Week 15 of the 2026 NFL season.</desc>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-5a74b8e1e22a61737979c6bf">
-    <title lang="en">MLB Epic Moments</title>
-    <sub-title lang="en">The Bucs Stop Here</sub-title>
-    <desc lang="en">The 1992 Pirates were one out away from advancing to the World Series when Braves catcher Francisco Cabrera stepped to the plate with the bases loaded and two outs in the ninth.</desc>
-  </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-5a74b8e1e22a61737979c6bf">
-    <title lang="en">MLB Epic Moments</title>
-    <sub-title lang="en">Rampaging Rockies</sub-title>
-    <desc lang="en">The Rockies' early struggles in 2007 would all but end any hopes of them playing October baseball. As September approached, they went on a rampage, winning 13 of 14 games to close out the regular season and force a one-game playoff vs. the Padres.</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5a74b8e1e22a61737979c6bf">
-    <title lang="en">Beyond the Wheel</title>
-    <desc lang="en">Documentary that includes four short films: "Chasing Davey," "The Kiss," "The Last American Hero is Junior Johnson," and "The White Knight."</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5a74b8e1e22a61737979c6bf">
-    <title lang="en">The Game That Changed Everything: Yankees vs. Red Sox Sox '04 ALCS</title>
-    <desc lang="en">A look back at the exciting 2004 ALCS matchup between bitter rivals the Yankees and the Red Sox, which featured Boston's historic comeback and led to the end of the team's World Series curse.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5a74b8e1e22a61737979c6bf">
     <title lang="en">Unrivaled: Earnhardt vs. Gordon</title>
@@ -922,17 +911,18 @@
     <title lang="en">The Game That Changed Everything: Yankees vs. Red Sox Sox '04 ALCS</title>
     <desc lang="en">A look back at the exciting 2004 ALCS matchup between bitter rivals the Yankees and the Red Sox, which featured Boston's historic comeback and led to the end of the team's World Series curse.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-6549306c83595c000815a696">
-    <title lang="en">Premier League Highlights Factory</title>
-    <desc lang="en">Watch soccer's stars, clubs and goals come to life in "Premier League Highlights Factory."</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5a74b8e1e22a61737979c6bf">
+    <title lang="en">Unrivaled: Earnhardt vs. Gordon</title>
+    <desc lang="en">Exploring the relationship between racing legends Dale Earnhardt and Jeff Gordon on and off the track. A look behind the public facade to highlight the unpredictable intersection of their lives and personalities and their impacts on NASCAR.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-6549306c83595c000815a696">
-    <title lang="en">Premier League Highlights Factory</title>
-    <desc lang="en">Watch soccer's stars, clubs and goals come to life in "Premier League Highlights Factory."</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5a74b8e1e22a61737979c6bf">
+    <title lang="en">Refuse to Lose: Jeff Gordon and the 1997 Daytona 500</title>
+    <desc lang="en">A revealing and personal look at Jeff Gordon, Ray Evernham, and the 24 team in the 12 days leading up to their victory in the 1997 Daytona 500.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-6549306c83595c000815a696">
-    <title lang="en">Premier League Highlights Factory</title>
-    <desc lang="en">Watch soccer's stars, clubs and goals come to life in "Premier League Highlights Factory."</desc>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-5a74b8e1e22a61737979c6bf">
+    <title lang="en">MLB Epic Moments</title>
+    <sub-title lang="en">The Bucs Stop Here</sub-title>
+    <desc lang="en">The 1992 Pirates were one out away from advancing to the World Series when Braves catcher Francisco Cabrera stepped to the plate with the bases loaded and two outs in the ninth.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-6549306c83595c000815a696">
     <title lang="en">Premier League Highlights Factory</title>
@@ -954,10 +944,29 @@
     <title lang="en">NBA on NBC Highlights Factory</title>
     <desc lang="en">The NBA's biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
-  <programme start="20261220193000 +0000" stop="20261220220000 +0000" channel="pluto-6792c30abc03978b9b8bb832">
-    <title lang="en">NBA G League Basketball</title>
-    <sub-title lang="en">Winter Showcase: Stockton Kings vs. Noblesville Boom</sub-title>
-    <desc lang="en">From Orange County Convention Center in Orlando, Fla.</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-6549306c83595c000815a696">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA's biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-6549306c83595c000815a696">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA's biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-6549306c83595c000815a696">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA's biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-6549306c83595c000815a696">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA's biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-6549306c83595c000815a696">
+    <title lang="en">10/10: NBC Sports Ranks</title>
+    <desc lang="en">The ultimate sports countdown for the social media era; Jac Collinsworth reveals the Top 10 highlights, viral moments and unforgettable NBC Sports action every week.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-6549306c83595c000815a696">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA's biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
   <programme start="20261220220000 +0000" stop="20261221003000 +0000" channel="pluto-6792c30abc03978b9b8bb832">
     <title lang="en">NBA G League Basketball</title>
@@ -969,10 +978,15 @@
     <sub-title lang="en">Winter Showcase: Oklahoma City Blue vs. Cleveland Charge</sub-title>
     <desc lang="en">From Orange County Convention Center in Orlando, Fla.</desc>
   </programme>
-  <programme start="20261220191554 +0000" stop="20261220204554 +0000" channel="pluto-5e66968a70f34c0007d050be">
-    <title lang="en">World Series Film</title>
-    <sub-title lang="en">1997 WS Film: FLA vs. CLE</sub-title>
-    <desc lang="en">The underdog Marlins defeated the Indians in seven games to win their first World Series title.</desc>
+  <programme start="20261221030000 +0000" stop="20261221032700 +0000" channel="pluto-6792c30abc03978b9b8bb832">
+    <title lang="en">NBA Action</title>
+    <sub-title lang="en">Celtics Claim the NBA Cup</sub-title>
+    <desc lang="en">Significant images and plays of American basketball.</desc>
+  </programme>
+  <programme start="20261221032700 +0000" stop="20261221052000 +0000" channel="pluto-6792c30abc03978b9b8bb832">
+    <title lang="en">Games of the Week</title>
+    <sub-title lang="en">Best Games of Week 8</sub-title>
+    <desc lang="en">Top highlights, performances, and matchups from the best games in the NBA.</desc>
   </programme>
   <programme start="20261220204554 +0000" stop="20261220231054 +0000" channel="pluto-5e66968a70f34c0007d050be">
     <title lang="en">Great Games</title>
@@ -989,10 +1003,10 @@
     <sub-title lang="en">4/15/26: Padres walk off after stellar home run robbery</sub-title>
     <desc lang="en">After an incredible home run robbery, the Padres walk it off in a dramatic 7-6 win over the Mariners</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220213000 +0000" channel="pluto-6a9741eb6d62a56d3b0df487">
-    <title lang="en">Speed Sport 1 - WISSOTA Racing - 40th Annual WISSOTA 100 | Night 4 Part 1</title>
-    <sub-title lang="en">Speed Sport 1 - WISSOTA Racing - 40th Annual WISSOTA 100</sub-title>
-    <desc lang="en">Part 1 of Night 4 of the 40th Annual WISSOTA 100 at I-94 Speedway in Fergus Falls, MN (9/18/2026)</desc>
+  <programme start="20261221050054 +0000" stop="20261221081054 +0000" channel="pluto-5e66968a70f34c0007d050be">
+    <title lang="en">Great Games</title>
+    <sub-title lang="en">9/21/01: Piazza delivers emotional HR</sub-title>
+    <desc lang="en">Mike Piazza hits a memorable go-ahead home run to lift the Mets to an emotional victory.</desc>
   </programme>
   <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="pluto-6a9741eb6d62a56d3b0df487">
     <title lang="en">Speed Sport 1 - WISSOTA Racing - 40th Annual WISSOTA 100 | Night 4 Part 2</title>
@@ -1011,9 +1025,10 @@
     <title lang="en">Speed Sport 1 - WISSOTA Racing - Thunder Bay Truck Centre Dirt Track Nationals Night 2</title>
     <desc lang="en">Night 2 of the Thunder Bay Truck Centre Dirt Track Nationals at Thunder City Speedway in Ontario (9/26/2026)</desc>
   </programme>
-  <programme start="20261220174500 +0000" stop="20261220205500 +0000" channel="pluto-5de94dacb394a300099fa22a">
-    <title lang="en">2021 PNC Championship - Final Round</title>
-    <desc lang="en">Tiger &amp; Charlie Woods face off against legends of the game with their families.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-6a9741eb6d62a56d3b0df487">
+    <title lang="en">Wired2Fish - Wired2Fish | Baits and Gear For the Biggest Catch</title>
+    <sub-title lang="en">Wired2Fish - Wired2Fish</sub-title>
+    <desc lang="en">The team from Wired2Fish delivers the goods on how to catch the biggest fish—wherever or whenever you're casting lines.</desc>
   </programme>
   <programme start="20261220205500 +0000" stop="20261220233500 +0000" channel="pluto-5de94dacb394a300099fa22a">
     <title lang="en">2022 PNC Championship - Final Round</title>
@@ -1023,25 +1038,9 @@
     <title lang="en">2023 PNC Championship - Final Round</title>
     <desc lang="en">Watch the final round of the 2023 PNC Championship, where Bernhard and Jason Langer teamed up to take home the fifth trophy for the Langer family.</desc>
   </programme>
-  <programme start="20261220192000 +0000" stop="20261220200700 +0000" channel="pluto-65493029ab052400089e9d2f">
-    <title lang="en">The Big Break</title>
-    <sub-title lang="en">The End is Near</sub-title>
-    <desc lang="en">Three compete, but only two will move on to play for the ultimate prize.</desc>
-  </programme>
-  <programme start="20261220200700 +0000" stop="20261220205800 +0000" channel="pluto-65493029ab052400089e9d2f">
-    <title lang="en">The Big Break</title>
-    <sub-title lang="en">The Finish Line</sub-title>
-    <desc lang="en">Finalists compete in 18 holes of match play to determine the winner.</desc>
-  </programme>
-  <programme start="20261220205800 +0000" stop="20261220214800 +0000" channel="pluto-65493029ab052400089e9d2f">
-    <title lang="en">The Big Break</title>
-    <sub-title lang="en">When David Met Sally...and Everyone Else</sub-title>
-    <desc lang="en">Teams meet and games are tested.</desc>
-  </programme>
-  <programme start="20261220214800 +0000" stop="20261220223700 +0000" channel="pluto-65493029ab052400089e9d2f">
-    <title lang="en">The Big Break</title>
-    <sub-title lang="en">Cracks in the Armor</sub-title>
-    <desc lang="en">Teammates are forced to rely on each other in a fight for immunity.</desc>
+  <programme start="20261221023000 +0000" stop="20261221054000 +0000" channel="pluto-5de94dacb394a300099fa22a">
+    <title lang="en">2024 PNC Championship - Final Round</title>
+    <desc lang="en">Tiger and Charlie Woods battled Bernhard and Jason Langer to take home the trophy for this family event.</desc>
   </programme>
   <programme start="20261220223700 +0000" stop="20261220232500 +0000" channel="pluto-65493029ab052400089e9d2f">
     <title lang="en">The Big Break</title>
@@ -1068,15 +1067,20 @@
     <sub-title lang="en">Arrivals and Departures</sub-title>
     <desc lang="en">Teams battle to reach the final four.</desc>
   </programme>
-  <programme start="20261220173000 +0000" stop="20261220203000 +0000" channel="pluto-681109b688b9d85d0938c6ba">
-    <title lang="en">2026 HSBC Championships Tennis</title>
-    <sub-title lang="en">2026 Quarterfinal 2 'Amanda Anisimova; Iva Jovic'</sub-title>
-    <desc lang="en">From Queen's Club in London.</desc>
+  <programme start="20261221024100 +0000" stop="20261221033000 +0000" channel="pluto-65493029ab052400089e9d2f">
+    <title lang="en">The Big Break</title>
+    <sub-title lang="en">Twist of Fate</sub-title>
+    <desc lang="en">Fierce competition whittles the field to three teams.</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220213000 +0000" channel="pluto-681109b688b9d85d0938c6ba">
-    <title lang="en">ATP Encore</title>
-    <sub-title lang="en">2026 Halle, Singles Final</sub-title>
-    <desc lang="en">Frances Tiafoe vs. Taylor Fritz.</desc>
+  <programme start="20261221033000 +0000" stop="20261221041800 +0000" channel="pluto-65493029ab052400089e9d2f">
+    <title lang="en">The Big Break</title>
+    <sub-title lang="en">The Longest Yard</sub-title>
+    <desc lang="en">The remaining three teams compete for a spot in the final.</desc>
+  </programme>
+  <programme start="20261221041800 +0000" stop="20261221050700 +0000" channel="pluto-65493029ab052400089e9d2f">
+    <title lang="en">The Big Break</title>
+    <sub-title lang="en">I Could've Been a Contender</sub-title>
+    <desc lang="en">One team falls short of the ultimate goal.</desc>
   </programme>
   <programme start="20261220213000 +0000" stop="20261221010000 +0000" channel="pluto-681109b688b9d85d0938c6ba">
     <title lang="en">2026 BOSS Open Tennis</title>
@@ -1087,14 +1091,15 @@
     <sub-title lang="en">Semi-Final 1 - AlexanderZverev VS TaylorFritz</sub-title>
     <desc lang="en">From Heristo Arena in Halle, Nordrhein-Westfalen, Germany.</desc>
   </programme>
-  <programme start="20261220194500 +0000" stop="20261220220000 +0000" channel="pluto-63a0e33a45264d000850ed7e">
-    <title lang="en">Italian Serie A Soccer</title>
-    <sub-title lang="en">Atalanta vs. Napoli</sub-title>
-    <desc lang="en">From New Balance Arena in Bergamo, Bergamo, Italy.</desc>
+  <programme start="20261221033000 +0000" stop="20261221043000 +0000" channel="pluto-681109b688b9d85d0938c6ba">
+    <title lang="en">ATP Encore</title>
+    <sub-title lang="en">2026 Halle, Singles Final</sub-title>
+    <desc lang="en">Frances Tiafoe vs. Taylor Fritz.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-63a0e33a45264d000850ed7e">
-    <title lang="en">CBS Sports Golazo Matchday</title>
-    <desc lang="en">CBS Sports Golazo Network is the year-round, 24/7 home for soccer fans with free matches, highlights, news and analysis.</desc>
+  <programme start="20261221043000 +0000" stop="20261221073000 +0000" channel="pluto-681109b688b9d85d0938c6ba">
+    <title lang="en">2026 HSBC Championships Tennis</title>
+    <sub-title lang="en">2026 Quarterfinal 2 'Amanda Anisimova; Iva Jovic'</sub-title>
+    <desc lang="en">From Queen's Club in London.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-63a0e33a45264d000850ed7e">
     <title lang="en">Scoreline: Soccer Highlights &amp; Analysis</title>
@@ -1112,15 +1117,17 @@
     <title lang="en">Scoreline: Soccer Highlights &amp; Analysis</title>
     <desc lang="en">News impacting global football and match highlights.</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="pluto-65ea8b928145cb0008509426">
-    <title lang="en">UCL Match Replay</title>
-    <sub-title lang="en">Arsenal vs. Shakhtar Donetsk</sub-title>
-    <desc lang="en">2024 League Phase, Matchday 3.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-63a0e33a45264d000850ed7e">
+    <title lang="en">CBS Sports Golazo Matchday</title>
+    <desc lang="en">CBS Sports Golazo Network is the year-round, 24/7 home for soccer fans with free matches, highlights, news and analysis.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="pluto-65ea8b928145cb0008509426">
-    <title lang="en">UCL Match Replay</title>
-    <sub-title lang="en">Sabah FK vs. Borussia Dortmund</sub-title>
-    <desc lang="en">2026 League Phase, Matchday 3.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-63a0e33a45264d000850ed7e">
+    <title lang="en">Scoreline: Soccer Highlights &amp; Analysis</title>
+    <desc lang="en">News impacting global football and match highlights.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-63a0e33a45264d000850ed7e">
+    <title lang="en">Scoreline: Soccer Highlights &amp; Analysis</title>
+    <desc lang="en">News impacting global football and match highlights.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="pluto-65ea8b928145cb0008509426">
     <title lang="en">UCL Match Replay</title>
@@ -1132,10 +1139,15 @@
     <sub-title lang="en">Liverpool vs. Villarreal</sub-title>
     <desc lang="en">2026 Group Stage, Matchday 3.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220223000 +0000" channel="pluto-60d39387706fe50007fda8e8">
-    <title lang="en">Velocity Tour 2027: Houston | Day 2</title>
-    <sub-title lang="en">Velocity Tour 2027: Houston</sub-title>
-    <desc lang="en">Velocity Tour 2027: Houston | Day 2</desc>
+  <programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="pluto-65ea8b928145cb0008509426">
+    <title lang="en">UCL Match Replay</title>
+    <sub-title lang="en">Manchester City vs. AEK Athens</sub-title>
+    <desc lang="en">2026 Group Stage, Matchday 3.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-65ea8b928145cb0008509426">
+    <title lang="en">UCL Best Goals</title>
+    <sub-title lang="en">Cristiano Ronaldo's Best Goals in the Champions League</sub-title>
+    <desc lang="en">The best UEFA Champions League goals.</desc>
   </programme>
   <programme start="20261220223000 +0000" stop="20261221001257 +0000" channel="pluto-60d39387706fe50007fda8e8">
     <title lang="en">Ultimate Bullfighters</title>
@@ -1157,17 +1169,20 @@
     <sub-title lang="en">2026 Ultimate Bullfighters 6.21.26</sub-title>
     <desc lang="en">Ultimate Bullfighters: High-energy freestyle bullfighting. See the world's best athletes face off!</desc>
   </programme>
-  <programme start="20261220191500 +0000" stop="20261220201500 +0000" channel="pluto-64d160f53c785e0008df525e">
-    <title lang="en">James Toney vs Mike McCallum 3</title>
-    <desc lang="en">On February 22nd, 1997 James Toney and Mike McCallum face each other for the final time at the Mohegan Sun Casino in Uncasville in a strong bout that lasted 12 rounds ending in a victory for Toney.</desc>
+  <programme start="20261221031129 +0000" stop="20261221032830 +0000" channel="pluto-60d39387706fe50007fda8e8">
+    <title lang="en">PBR Shorts</title>
+    <sub-title lang="en">PBR Shorts 4</sub-title>
+    <desc lang="en">2019 Rookie of the Year sits down with JW Hart to talk about what it is like to grow up in an adoptive family.</desc>
   </programme>
-  <programme start="20261220201500 +0000" stop="20261220211500 +0000" channel="pluto-64d160f53c785e0008df525e">
-    <title lang="en">James Toney vs Tim Littles</title>
-    <desc lang="en">On March 5th, 1994 James Toney and Tim Littles fought at the Olympic Auditorium in Los Angeles for IBF World Super middleweight titles resulting in a technical knockout victory for Toney.</desc>
+  <programme start="20261221032830 +0000" stop="20261221050000 +0000" channel="pluto-60d39387706fe50007fda8e8">
+    <title lang="en">Ultimate Bullfighters</title>
+    <sub-title lang="en">2026 Ultimate Bullfighters 7.5.26</sub-title>
+    <desc lang="en">Ultimate Bullfighters: High-energy freestyle bullfighting. See the world's best athletes face off!</desc>
   </programme>
-  <programme start="20261220211500 +0000" stop="20261220221500 +0000" channel="pluto-64d160f53c785e0008df525e">
-    <title lang="en">Janibek Alimkhanuly vs Hassan N'Dam N'Jikam</title>
-    <desc lang="en">On November 20th, 2021, Janibek Alimkhanuly fought Hassan N'Dam N'Jikam in a middleweight championship bout at the Mandalay Bay in Las Vegas. Janibek was dominant from the start, scoring a knockdown in round three and stopping N'Jikam in round eight.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060123 +0000" channel="pluto-60d39387706fe50007fda8e8">
+    <title lang="en">TSC- Life WIth Pets</title>
+    <sub-title lang="en">PBR Life With Pets</sub-title>
+    <desc lang="en">Go beyond the bucking bulls to meet the animal companions of the worlds best riders</desc>
   </programme>
   <programme start="20261220221500 +0000" stop="20261220231500 +0000" channel="pluto-64d160f53c785e0008df525e">
     <title lang="en">Janibek Alimkhanuly vs Rob Brant</title>
@@ -1189,20 +1204,17 @@
     <title lang="en">Joe Smith Jr vs Maxim Vlasov</title>
     <desc lang="en">On April 10th, 2021, Joe Smith Jr fought Maxim Vlasov for the WBO World Light Heavyweight Title at Osage Casino in Tulsa. In a great battle, Joe Smith Jr barely pulled off a very close majority decision victory.</desc>
   </programme>
-  <programme start="20261220192900 +0000" stop="20261220201200 +0000" channel="pluto-649b6898f2ec0000081a9460">
-    <title lang="en">Boxing</title>
-    <sub-title lang="en">2020: Vergil Ortiz Jr. vs Samuel Vargas</sub-title>
-    <desc lang="en">WBA gold welterweight title bout. From July 24, 2020, at the Fantasy Springs Casino in Indio, Calif.</desc>
+  <programme start="20261221021500 +0000" stop="20261221031500 +0000" channel="pluto-64d160f53c785e0008df525e">
+    <title lang="en">Johnny Tapia vs Danny Romero</title>
+    <desc lang="en">On July 18th, 1997, Johnny Tapia fought Danny Romero for the IBF &amp; WBO Super Flyweight Titles at the Thomas &amp; Mack Center in Las Vegas. In a highly anticipated fight and an incredible battle, Tapia came out on top with a close unanimous decision win.</desc>
   </programme>
-  <programme start="20261220201200 +0000" stop="20261220212800 +0000" channel="pluto-649b6898f2ec0000081a9460">
-    <title lang="en">Boxing</title>
-    <sub-title lang="en">2022: Ryan Garcia vs Emmanuel Tagoe</sub-title>
-    <desc lang="en">From April 9, 2022, at the Alamodome in San Antonio, Texas.</desc>
+  <programme start="20261221031500 +0000" stop="20261221041500 +0000" channel="pluto-64d160f53c785e0008df525e">
+    <title lang="en">Jorge Arce vs Hussein Hussein</title>
+    <desc lang="en">On March 19th, 2005, Jorge Arce fought Hussein Hussein in a WBC Flyweight Title Eliminator at the MGM Grand in Las Vegas. In an action-packed fight, the victorious Jorge Arce scored the knockdown in the 10th round that stopped the fight.</desc>
   </programme>
-  <programme start="20261220212800 +0000" stop="20261220222300 +0000" channel="pluto-649b6898f2ec0000081a9460">
-    <title lang="en">Boxing</title>
-    <sub-title lang="en">2025: Paul vs. Chavez Jr.</sub-title>
-    <desc lang="en">'The Problem Child' is back, as Jake Paul takes on former WBC champion Julio Cesar Chavez Jr. in Anaheim.</desc>
+  <programme start="20261221041500 +0000" stop="20261221051500 +0000" channel="pluto-64d160f53c785e0008df525e">
+    <title lang="en">Jorge Arce vs Wilfredo Vazquez Jr.</title>
+    <desc lang="en">On May 7th, 2011, Jorge Arce fought Wilfredo Vazquez Jr for the WBO Super Bantamweight Title at the MGM Grand in Las Vegas. In a very close fight that might have been a draw, Vazquez Jr's corner controversially threw in the towel in the final round.</desc>
   </programme>
   <programme start="20261220222300 +0000" stop="20261220232400 +0000" channel="pluto-649b6898f2ec0000081a9460">
     <title lang="en">Boxing</title>
@@ -1229,10 +1241,25 @@
     <sub-title lang="en">Keyshawn Davis vs. Jamaine Ortiz</sub-title>
     <desc lang="en">Undefeated American star Keyshawn Davis was back, moving to super lightweight to face Jamaine Ortiz.</desc>
   </programme>
-  <programme start="20261220184500 +0000" stop="20261220221500 +0000" channel="pluto-5ebc8688f3697d00072f7cf8">
-    <title lang="en">Bellator MMA Full Fight Cards</title>
-    <sub-title lang="en">Bellator 296: Mousasi vs. Edwards</sub-title>
-    <desc lang="en">Bellator 296: Mousasi vs. Edwards was a mixed martial arts event produced by Bellator MMA that took place on May 12, 2023, at Accor Arena in Paris, France.</desc>
+  <programme start="20261221022700 +0000" stop="20261221025500 +0000" channel="pluto-649b6898f2ec0000081a9460">
+    <title lang="en">Boxing</title>
+    <sub-title lang="en">Josh Padley vs. Moussa Gholam</sub-title>
+    <desc lang="en">All the boxing action.</desc>
+  </programme>
+  <programme start="20261221025500 +0000" stop="20261221035000 +0000" channel="pluto-649b6898f2ec0000081a9460">
+    <title lang="en">Boxing</title>
+    <sub-title lang="en">Erislandy Lara vs. Tim Tszyu</sub-title>
+    <desc lang="en">WBA middleweight champion Erislandy Lara (32-3-3, 19 KOs) defends his title against Tim Tszyu (28-3, 18 KOs). From Cbus Super Stadium in Queensland, Australia.</desc>
+  </programme>
+  <programme start="20261221035000 +0000" stop="20261221043400 +0000" channel="pluto-649b6898f2ec0000081a9460">
+    <title lang="en">Boxing</title>
+    <sub-title lang="en">2020: Vergil Ortiz Jr. vs Samuel Vargas</sub-title>
+    <desc lang="en">WBA gold welterweight title bout. From July 24, 2020, at the Fantasy Springs Casino in Indio, Calif.</desc>
+  </programme>
+  <programme start="20261221043400 +0000" stop="20261221055000 +0000" channel="pluto-649b6898f2ec0000081a9460">
+    <title lang="en">Boxing</title>
+    <sub-title lang="en">2022: Ryan Garcia vs Emmanuel Tagoe</sub-title>
+    <desc lang="en">From April 9, 2022, at the Alamodome in San Antonio, Texas.</desc>
   </programme>
   <programme start="20261220221500 +0000" stop="20261221014500 +0000" channel="pluto-5ebc8688f3697d00072f7cf8">
     <title lang="en">Bellator MMA Full Fight Cards</title>
@@ -1244,20 +1271,10 @@
     <sub-title lang="en">Bellator 298: Storley vs. Ward</sub-title>
     <desc lang="en">Bellator 298: Storley vs. Ward was a mixed martial arts event produced by Bellator MMA that took place on August 11, 2023, at the Sanford Pentagon in Sioux Falls, South Dakota, United States.</desc>
   </programme>
-  <programme start="20261220195700 +0000" stop="20261220205600 +0000" channel="pluto-6334a574605f140007e233c4">
-    <title lang="en">PFL in 60</title>
-    <sub-title lang="en">2026: Chicago</sub-title>
-    <desc lang="en">PFL Chicago is headlined by Sergio Pettis vs. unbeaten Mitch McKee, with a stacked card of top contenders and rising stars.</desc>
-  </programme>
-  <programme start="20261220205600 +0000" stop="20261220215600 +0000" channel="pluto-6334a574605f140007e233c4">
-    <title lang="en">PFL in 60</title>
-    <sub-title lang="en">2026: Dubai</sub-title>
-    <desc lang="en">Relive the night that was PFL Dubai as the PFL returned to the Coca-Cola Arena.</desc>
-  </programme>
-  <programme start="20261220215600 +0000" stop="20261220225500 +0000" channel="pluto-6334a574605f140007e233c4">
-    <title lang="en">PFL in 60</title>
-    <sub-title lang="en">2026: MENA 10</sub-title>
-    <desc lang="en">PFL MENA 10 in Riyadh featured Saudi star Hattan Alsaif vs. Dania Ouhachi in the catchweight main event, plus Hazem Kayyali vs. Hassan Shaaban in a welterweight tournament showdown.</desc>
+  <programme start="20261221044500 +0000" stop="20261221073000 +0000" channel="pluto-5ebc8688f3697d00072f7cf8">
+    <title lang="en">Bellator MMA Full Fight Cards</title>
+    <sub-title lang="en">Bellator 299: Eblen vs. Edwards</sub-title>
+    <desc lang="en">Bellator 299: Eblen vs. Edwards was a mixed martial arts event produced by Bellator MMA, that took place on September 23, 2023, at the 3Arena in Dublin, Ireland.</desc>
   </programme>
   <programme start="20261220225500 +0000" stop="20261220235400 +0000" channel="pluto-6334a574605f140007e233c4">
     <title lang="en">PFL in 60</title>
@@ -1279,15 +1296,25 @@
     <sub-title lang="en">Paul vs. Chavez Jr.</sub-title>
     <desc lang="en">Relive the best moments as Jake Paul battles former world champion Julio Cesar Chavez Jr. in a boxing showdown.</desc>
   </programme>
-  <programme start="20261220191031 +0000" stop="20261220205126 +0000" channel="pluto-6a30478d0be0264f4a4e227c">
-    <title lang="en">WWE NXT</title>
-    <sub-title lang="en">April 7th 2026</sub-title>
-    <desc lang="en">Lola Vice opens her NXT Women's Title reign with a celebration.</desc>
+  <programme start="20261221025300 +0000" stop="20261221032800 +0000" channel="pluto-6334a574605f140007e233c4">
+    <title lang="en">Best of Jake Paul</title>
+    <sub-title lang="en">Paul vs. Perry</sub-title>
+    <desc lang="en">Relive the best moments as Jake Paul battles bare-knuckle boxing star Mike Perry in an explosive showdown.</desc>
   </programme>
-  <programme start="20261220205126 +0000" stop="20261220223227 +0000" channel="pluto-6a30478d0be0264f4a4e227c">
-    <title lang="en">WWE NXT</title>
-    <sub-title lang="en">March 10th 2026</sub-title>
-    <desc lang="en">NXT Superstars react to the fallout from NXT Vengeance Day. Jasper Troy, Eli Knight and Sean Legacy clash in a Triple Threat Match.</desc>
+  <programme start="20261221032800 +0000" stop="20261221040000 +0000" channel="pluto-6334a574605f140007e233c4">
+    <title lang="en">2026 PFL Title Fights</title>
+    <sub-title lang="en">Eblen vs. Kasanganay 2</sub-title>
+    <desc lang="en">Johnny Eblen and Impa Kasanganay renew their rivalry for the interim PFL middleweight world title.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221045500 +0000" channel="pluto-6334a574605f140007e233c4">
+    <title lang="en">PFL in 60</title>
+    <sub-title lang="en">2026 PFL Tampa</sub-title>
+    <desc lang="en">Cris Cyborg faces Ketlen Vieira, while Gadzhi Rabadanov takes on Tracy Reeder in Tampa.</desc>
+  </programme>
+  <programme start="20261221045500 +0000" stop="20261221071100 +0000" channel="pluto-6334a574605f140007e233c4">
+    <title lang="en">PFL Lineage</title>
+    <sub-title lang="en">2026: Light Heavyweight Championship</sub-title>
+    <desc lang="en">Speed meets strength at 205. Relive the fighters who shaped light heavyweight and the moments proving the path to the title is never safe.</desc>
   </programme>
   <programme start="20261220223227 +0000" stop="20261221001331 +0000" channel="pluto-6a30478d0be0264f4a4e227c">
     <title lang="en">WWE NXT</title>
@@ -1304,19 +1331,10 @@
     <sub-title lang="en">March 31st 2026</sub-title>
     <desc lang="en">Joe Hendry, Ethan Page, Ricky Saints and Tony D'Angelo sign the contract for the NXT Title Fatal 4-Way Match at Stand &amp; Deliver.</desc>
   </programme>
-  <programme start="20261220185900 +0000" stop="20261220200300 +0000" channel="pluto-59b722526996084038c01e1b">
-    <title lang="en">TNA Epics</title>
-    <sub-title lang="en">The Hogan Controversy</sub-title>
-    <desc lang="en">Featuring Jeff Jarrett's controversial attack on Hulk Hogan in Japan in 2003.</desc>
-  </programme>
-  <programme start="20261220200300 +0000" stop="20261220220000 +0000" channel="pluto-59b722526996084038c01e1b">
-    <title lang="en">TNA iMPACT!</title>
-    <desc lang="en">The Triple Threat Revolver returns to determine the next challenger to the TNA World Title; Jason Hotch defends the International Championship against Fabian Aichner and Gabby Forza faces Zoey Serrano!</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220225900 +0000" channel="pluto-59b722526996084038c01e1b">
-    <title lang="en">IMPACT in 60</title>
-    <sub-title lang="en">Steel Asylum</sub-title>
-    <desc lang="en">A look back at the high-risk X-Division spectacle that was the Steel Asylum match.</desc>
+  <programme start="20261221033545 +0000" stop="20261221051653 +0000" channel="pluto-6a30478d0be0264f4a4e227c">
+    <title lang="en">WWE NXT</title>
+    <sub-title lang="en">NXT Revenge Week 1</sub-title>
+    <desc lang="en">With payback on his mind, Tony D'Angelo defends the NXT Title against Ethan Page.</desc>
   </programme>
   <programme start="20261220225900 +0000" stop="20261221000100 +0000" channel="pluto-59b722526996084038c01e1b">
     <title lang="en">Impact in 60: AJ Styles: Early Days</title>
@@ -1336,10 +1354,14 @@
     <sub-title lang="en">Best of Knockouts</sub-title>
     <desc lang="en">From the archives of Total Nonstop Action Wrestling, Mick Foley presents the best matches knock-outs ever staged in the TNA promotion.</desc>
   </programme>
-  <programme start="20261220184500 +0000" stop="20261220215900 +0000" channel="pluto-682e43b21295f98347710917">
-    <title lang="en">Women's Football</title>
-    <sub-title lang="en">WFA: D.C. Divas at Pittsburgh Passion</sub-title>
-    <desc lang="en">All Women’s Sports Network (AWSN) is a global sports television network dedicated exclusively to women’s sports. The channel offers live women’s sports matches and games, featuring some of the biggest leagues in the world.</desc>
+  <programme start="20261221025900 +0000" stop="20261221040300 +0000" channel="pluto-59b722526996084038c01e1b">
+    <title lang="en">TNA Epics</title>
+    <sub-title lang="en">The Hogan Controversy</sub-title>
+    <desc lang="en">Featuring Jeff Jarrett's controversial attack on Hulk Hogan in Japan in 2003.</desc>
+  </programme>
+  <programme start="20261221040300 +0000" stop="20261221060000 +0000" channel="pluto-59b722526996084038c01e1b">
+    <title lang="en">TNA iMPACT!</title>
+    <desc lang="en">The Triple Threat Revolver returns to determine the next challenger to the TNA World Title; Jason Hotch defends the International Championship against Fabian Aichner and Gabby Forza faces Zoey Serrano!</desc>
   </programme>
   <programme start="20261220215900 +0000" stop="20261221000000 +0000" channel="pluto-682e43b21295f98347710917">
     <title lang="en">2026 WBSC Women's Softball World Cup</title>
@@ -1351,36 +1373,36 @@
     <sub-title lang="en">Mexico vs. Brazil</sub-title>
     <desc lang="en">From Devon Park in Oklahoma City, Okla.</desc>
   </programme>
-  <programme start="20261220180221 +0000" stop="20261220202631 +0000" channel="pluto-686d8dd294a028da3ac59566">
-    <title lang="en">2025 Red Bull Rampage</title>
-    <desc lang="en">Short Description</desc>
+  <programme start="20261221021500 +0000" stop="20261221043000 +0000" channel="pluto-682e43b21295f98347710917">
+    <title lang="en">Spanish Women's Primera División Soccer</title>
+    <sub-title lang="en">Sevilla FC vs. Real Madrid</sub-title>
+    <desc lang="en">From Ciudad Deportiva José Ramón Cisneros Palacios in Seville, Andalusia, Spain.</desc>
   </programme>
-  <programme start="20261220202631 +0000" stop="20261220223000 +0000" channel="pluto-686d8dd294a028da3ac59566">
-    <title lang="en">Northwoods Softball</title>
-    <desc lang="en">Short Description</desc>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-682e43b21295f98347710917">
+    <title lang="en">Invincible</title>
+    <sub-title lang="en">Navratilova: Evert Rivalry</sub-title>
+    <desc lang="en">Martina Navratilova and Chris Evert shared a rivalry and a bond during the 1970s and 1980s.</desc>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261221040206 +0000" channel="pluto-686d8dd294a028da3ac59566">
+  <programme start="20261221050000 +0000" stop="20261221071500 +0000" channel="pluto-682e43b21295f98347710917">
+    <title lang="en">2026 WBSC Women's Softball World Cup</title>
+    <sub-title lang="en">Mexico vs. Netherlands</sub-title>
+    <desc lang="en">From Devon Park in Oklahoma City, Okla.</desc>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230956 +0000" channel="pluto-686d8dd294a028da3ac59566">
+    <title lang="en">Sail GP</title>
+    <desc lang="en">Sail GP Plymouth 2022 International Highlights</desc>
+  </programme>
+  <programme start="20261220230956 +0000" stop="20261220233000 +0000" channel="pluto-686d8dd294a028da3ac59566">
+    <title lang="en">Sail GP</title>
+    <desc lang="en">Sail GP Saint-Tropez 2022 International Highlights</desc>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221050206 +0000" channel="pluto-686d8dd294a028da3ac59566">
     <title lang="en">2026 Cherokee Invitational - Day 1 Double Header</title>
     <desc lang="en">LIVE Competitive NCAA Women’s Basketball from the heart of Cherokee, NC</desc>
   </programme>
-  <programme start="20261220184028 +0000" stop="20261220200531 +0000" channel="pluto-683df56f5195c2a60a3f5559">
-    <title lang="en">Swimming and Diving: USC at Stanford [Katie Ledecky, Simone Manuel]</title>
-    <desc lang="en">Olympic champions Katie Ledecky and Simone Manuel lead Stanford against USC.</desc>
-  </programme>
-  <programme start="20261220200531 +0000" stop="20261220205258 +0000" channel="pluto-683df56f5195c2a60a3f5559">
-    <title lang="en">World Poker Tour</title>
-    <sub-title lang="en">WPT Ladies Championship 2023 - Part 1</sub-title>
-    <desc lang="en">The Final Table of the first ever WPT Ladies Championship at Wynn Las Vegas is set.</desc>
-  </programme>
-  <programme start="20261220205258 +0000" stop="20261220213950 +0000" channel="pluto-683df56f5195c2a60a3f5559">
-    <title lang="en">World Poker Tour</title>
-    <sub-title lang="en">WPT Ladies Championship 2023 - Part 2</sub-title>
-    <desc lang="en">Six talented poker competitors remain in the first ever WPT Ladies Championship.</desc>
-  </programme>
-  <programme start="20261220213950 +0000" stop="20261220222752 +0000" channel="pluto-683df56f5195c2a60a3f5559">
-    <title lang="en">World Poker Tour</title>
-    <sub-title lang="en">WPT Ladies Championship 2023 - Part 3</sub-title>
-    <desc lang="en">Kathy Leibert finds herself as the shortest stack at the table with only four women remaining.</desc>
+  <programme start="20261221050206 +0000" stop="20261221054226 +0000" channel="pluto-686d8dd294a028da3ac59566">
+    <title lang="en">Sail GP</title>
+    <desc lang="en">Sail GP San Francisco 2023 International Highlights</desc>
   </programme>
   <programme start="20261220222752 +0000" stop="20261220231556 +0000" channel="pluto-683df56f5195c2a60a3f5559">
     <title lang="en">World Poker Tour</title>
@@ -1400,31 +1422,9 @@
     <title lang="en">Gymnastics: Denver At Oregon State [Sophia Esposito]</title>
     <desc lang="en">Oregon State welcomes Denver to Gill Coliseum for a late-season women's gymnastics meet on all four events.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
-    <title lang="en">World Poker Tour</title>
-    <sub-title lang="en">WPT CHOCTAW - PT3</sub-title>
-    <desc lang="en">World Poker Tour ignited the global poker boom with a unique television show based on a series of high-stakes tournaments. WPT events turned Gus Hansen into the Great Dane and Daniel Negreanu into Kid Poker, and created dozens of poker-made millionaires.</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
-    <title lang="en">World Poker Tour</title>
-    <sub-title lang="en">Legends of Poker - PT1</sub-title>
-    <desc lang="en">World Poker Tour ignited the global poker boom with a unique television show based on a series of high-stakes tournaments. WPT events turned Gus Hansen into the Great Dane and Daniel Negreanu into Kid Poker, and created dozens of poker-made millionaires.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220221500 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
-    <title lang="en">WPT World Championship Final Table Livestream</title>
-    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
-  </programme>
-  <programme start="20261220221500 +0000" stop="20261220223000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
-    <title lang="en">WPT World Championship Final Table Livestream</title>
-    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220224500 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
-    <title lang="en">WPT World Championship Final Table Livestream</title>
-    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
-  </programme>
-  <programme start="20261220224500 +0000" stop="20261220230000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
-    <title lang="en">WPT World Championship Final Table Livestream</title>
-    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
+  <programme start="20261221033607 +0000" stop="20261221054443 +0000" channel="pluto-683df56f5195c2a60a3f5559">
+    <title lang="en">Softball: Texas A&amp;M vs Oregon</title>
+    <desc lang="en">Texas A&amp;M confronts Oregon in the Mary Nutter Collegiate Classic.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
     <title lang="en">WPT World Championship Final Table Livestream</title>
@@ -1454,10 +1454,29 @@
     <title lang="en">WPT World Championship Final Table Livestream</title>
     <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5fc54366b04b2300072e31af">
-    <title lang="en">Poker After Dark</title>
-    <sub-title lang="en">Railbird Heaven Cash Game #1</sub-title>
-    <desc lang="en">Diving into the world of poker, including all the biggest tournaments.</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
+    <title lang="en">WPT World Championship Final Table Livestream</title>
+    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
+    <title lang="en">WPT World Championship Final Table Livestream</title>
+    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
+    <title lang="en">WPT World Championship Final Table Livestream</title>
+    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
+    <title lang="en">WPT World Championship Final Table Livestream</title>
+    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
+    <title lang="en">WPT World Championship Final Table Livestream</title>
+    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221051500 +0000" channel="pluto-5616f9c0ada51f8004c4b091">
+    <title lang="en">WPT World Championship Final Table Livestream</title>
+    <desc lang="en">This is it. The final showdown. Watch live as players battle for glory in the #WPTWorldChampionship- one winner, zero second chances.</desc>
   </programme>
   <programme start="20261220210000 +0000" stop="20261221000000 +0000" channel="pluto-5fc54366b04b2300072e31af">
     <title lang="en">Poker Masters</title>
@@ -1469,55 +1488,30 @@
     <sub-title lang="en">Week 4</sub-title>
     <desc lang="en">Daniel Negreanu, Jennifer Harman, Frank Kassela, Christian Soto, Kristy Arnett, and Brandon Myers headline a $5/$10 cash game.</desc>
   </programme>
-  <programme start="20261220195900 +0000" stop="20261220205900 +0000" channel="pluto-65c69b683ba51e00084534a3">
-    <title lang="en">Monster Jam Primetime</title>
-    <sub-title lang="en">The Action Heats Up In Detroit</sub-title>
-    <desc lang="en">THE ACTION HEATS UP IN DETROIT - This week on Monster Jam Primetime, we catch up with Stadium Championship Series East again with epic Monster Jam action from Ford Field in Detroit.</desc>
-  </programme>
-  <programme start="20261220205900 +0000" stop="20261220220000 +0000" channel="pluto-65c69b683ba51e00084534a3">
-    <title lang="en">Monster Jam Primetime</title>
-    <sub-title lang="en">Back For More From Detroit</sub-title>
-    <desc lang="en">BACK FOR MORE FROM DETROIT - Monster Jam Primetime returns to Ford Field in Detroit as the battle for the Stadium Championship Series East title continues in Motown.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-65c69b683ba51e00084534a3">
-    <title lang="en">Monster Jam Primetime</title>
-    <sub-title lang="en">Battle In Birmingham</sub-title>
-    <desc lang="en">BATTLE IN BIRMINGHAM - Stadium Championship Series West heads to Protective Stadium as twelve of the best drivers in Monster Jam compete for the overall event title.</desc>
+  <programme start="20261221050000 +0000" stop="20261221100000 +0000" channel="pluto-5fc54366b04b2300072e31af">
+    <title lang="en">Friday Night Poker</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Barstool Smitty, Jennifer Tilly, Uncle Ron, The Manz, Sam Simmons and Jordan Young headline a $5/$10 cash game.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221020100 +0000" channel="pluto-65c69b683ba51e00084534a3">
     <title lang="en">Monster Jam LIVE</title>
     <sub-title lang="en">LIVE: Monster Jam from Anaheim, California - 1/17/2026</sub-title>
     <desc lang="en">Tune in LIVE as Monster Jam rolls into Anaheim, California on January 17, 2026.</desc>
   </programme>
-  <programme start="20261220194225 +0000" stop="20261220200815 +0000" channel="pluto-6400f731d200410008f9b339">
-    <title lang="en">Dirt Every Day</title>
-    <sub-title lang="en">Return of the Red Rubicon Chevy</sub-title>
-    <desc lang="en">The guys fix up Dave Chappelle's red Chevy to clear 40-inch tires.</desc>
+  <programme start="20261221020100 +0000" stop="20261221030100 +0000" channel="pluto-65c69b683ba51e00084534a3">
+    <title lang="en">Monster Jam Primetime</title>
+    <sub-title lang="en">High Octane in Hollywood</sub-title>
+    <desc lang="en">HIGH OCTANE IN HOLLYWOOD - Monster Jam goes Hollywood as the Stadium Championship Series West points battle between Son-uva Digger and Grave Digger takes the spotlight at SoFi Stadium in Inglewood.</desc>
   </programme>
-  <programme start="20261220200815 +0000" stop="20261220203821 +0000" channel="pluto-6400f731d200410008f9b339">
-    <title lang="en">Engine Masters</title>
-    <sub-title lang="en">Do Cylinder Heads Matter Under Boost?</sub-title>
-    <desc lang="en">The crew checks out how cylinder heads affect horsepower under boost.</desc>
+  <programme start="20261221030100 +0000" stop="20261221040100 +0000" channel="pluto-65c69b683ba51e00084534a3">
+    <title lang="en">Monster Jam Primetime</title>
+    <sub-title lang="en">Monster Jam Powers Into PA</sub-title>
+    <desc lang="en">MONSTER JAM POWERS INTO PENNSYLVANIA! - A series champion is crowned when Stadium Championship Series East takes over Lincoln Financial Field in Philadelphia.</desc>
   </programme>
-  <programme start="20261220203821 +0000" stop="20261220210512 +0000" channel="pluto-6400f731d200410008f9b339">
-    <title lang="en">Engine Masters</title>
-    <sub-title lang="en">Does Octane Make Power?</sub-title>
-    <desc lang="en">Tests with 87, 91, 110, 116 and E85 check octane's effect on power.</desc>
-  </programme>
-  <programme start="20261220210512 +0000" stop="20261220213732 +0000" channel="pluto-6400f731d200410008f9b339">
-    <title lang="en">Engine Masters</title>
-    <sub-title lang="en">The Blow-Through Battle: Carb v. TBI</sub-title>
-    <desc lang="en">The guys put a blow-through carb up against a throttle-body-style EFI.</desc>
-  </programme>
-  <programme start="20261220213732 +0000" stop="20261220220823 +0000" channel="pluto-6400f731d200410008f9b339">
-    <title lang="en">Engine Masters</title>
-    <sub-title lang="en">Mandrel- v. Crunch-Bent Exhaust</sub-title>
-    <desc lang="en">The guys test mandrel-bent exhaust against what the local shop bends up.</desc>
-  </programme>
-  <programme start="20261220220823 +0000" stop="20261220223931 +0000" channel="pluto-6400f731d200410008f9b339">
-    <title lang="en">Engine Masters</title>
-    <sub-title lang="en">Oil Filter Shootout</sub-title>
-    <desc lang="en">The crew tests 10 different filters in a hunt for the best units available.</desc>
+  <programme start="20261221040100 +0000" stop="20261221050100 +0000" channel="pluto-65c69b683ba51e00084534a3">
+    <title lang="en">Monster Jam Primetime</title>
+    <sub-title lang="en">High Octane in Hollywood</sub-title>
+    <desc lang="en">HIGH OCTANE IN HOLLYWOOD - Monster Jam goes Hollywood as the Stadium Championship Series West points battle between Son-uva Digger and Grave Digger takes the spotlight at SoFi Stadium in Inglewood.</desc>
   </programme>
   <programme start="20261220223931 +0000" stop="20261220231025 +0000" channel="pluto-6400f731d200410008f9b339">
     <title lang="en">Engine Masters</title>
@@ -1554,40 +1548,35 @@
     <sub-title lang="en">Mopar Muscle Showdown!</sub-title>
     <desc lang="en">It's a battle between the iconic 440 Six Pack and the legendary 426 Hemi.</desc>
   </programme>
-  <programme start="20261220194800 +0000" stop="20261220201600 +0000" channel="pluto-63b48016d9dd51000828fa37">
-    <title lang="en">Blacktop Speed Shop</title>
-    <sub-title lang="en">Air, Fuel &amp; Falcon Fire</sub-title>
-    <desc lang="en">Transforming vehicles with performance and styling upgrades.</desc>
+  <programme start="20261221020641 +0000" stop="20261221023850 +0000" channel="pluto-6400f731d200410008f9b339">
+    <title lang="en">Engine Masters</title>
+    <sub-title lang="en">Screaming 8K RPM!!</sub-title>
+    <desc lang="en">The guys demonstrate how improved airflow on a small motor equals pure RPM.</desc>
   </programme>
-  <programme start="20261220201600 +0000" stop="20261220204100 +0000" channel="pluto-63b48016d9dd51000828fa37">
-    <title lang="en">Music City Trucks</title>
-    <sub-title lang="en">Ford F-150 Project Beast Mode - Part 1 Measuring Upgrades</sub-title>
-    <desc lang="en">Hosts Marc Christ and Brandon Burke mix Nashville's flavor with truck builds, including classic and late-model pickups, sport trucks and SUVs.</desc>
+  <programme start="20261221023850 +0000" stop="20261221030716 +0000" channel="pluto-6400f731d200410008f9b339">
+    <title lang="en">Engine Masters</title>
+    <sub-title lang="en">It's the Oil Pump Pump-Off!!</sub-title>
+    <desc lang="en">The guys put standard, high-volume and high-pressure oil pumps to the test.</desc>
   </programme>
-  <programme start="20261220204100 +0000" stop="20261220210800 +0000" channel="pluto-63b48016d9dd51000828fa37">
-    <title lang="en">Engine Power</title>
-    <sub-title lang="en">Small Block Shootout: 305 SBC Chassis Dyno</sub-title>
-    <desc lang="en">Pro engine tips on assembling and tuning everything from street engines to full-race motors.</desc>
+  <programme start="20261221030716 +0000" stop="20261221033745 +0000" channel="pluto-6400f731d200410008f9b339">
+    <title lang="en">Engine Masters</title>
+    <sub-title lang="en">Exhaust for Turbos - The Dos and Dont's</sub-title>
+    <desc lang="en">The crew tries to find the right balance of decibel levels and performance.</desc>
   </programme>
-  <programme start="20261220210800 +0000" stop="20261220213500 +0000" channel="pluto-63b48016d9dd51000828fa37">
-    <title lang="en">Engine Power</title>
-    <sub-title lang="en">Small Block Shootout: 302 SBF Chassis Dyno</sub-title>
-    <desc lang="en">Pro engine tips on assembling and tuning everything from street engines to full-race motors.</desc>
+  <programme start="20261221033745 +0000" stop="20261221040252 +0000" channel="pluto-6400f731d200410008f9b339">
+    <title lang="en">Engine Masters</title>
+    <sub-title lang="en">The Wedge Head Shootout!!</sub-title>
+    <desc lang="en">It's a battle of price vs. power for street-centric wedge cylinder heads.</desc>
   </programme>
-  <programme start="20261220213500 +0000" stop="20261220220300 +0000" channel="pluto-63b48016d9dd51000828fa37">
-    <title lang="en">Dirt &amp; Trails</title>
-    <sub-title lang="en">Welcome to Dirt and Trails</sub-title>
-    <desc lang="en">"Dirt &amp; Trails" kicks off with a 1987 Land Cruiser and a 1994 F-150, affectionately named Project Leadfoot.</desc>
+  <programme start="20261221040252 +0000" stop="20261221043152 +0000" channel="pluto-6400f731d200410008f9b339">
+    <title lang="en">Engine Masters</title>
+    <sub-title lang="en">Hilborn Stacks!</sub-title>
+    <desc lang="en">Individual runner systems look cool, but do they actually make more power?</desc>
   </programme>
-  <programme start="20261220220300 +0000" stop="20261220222900 +0000" channel="pluto-63b48016d9dd51000828fa37">
-    <title lang="en">Dirt &amp; Trails</title>
-    <sub-title lang="en">Project Leadfoot Gets A Lift Kit</sub-title>
-    <desc lang="en">Project Leadfoot gets a new roll cage, then upgrades to the lift, suspension, steering and brakes.</desc>
-  </programme>
-  <programme start="20261220222900 +0000" stop="20261220225700 +0000" channel="pluto-63b48016d9dd51000828fa37">
-    <title lang="en">Dirt &amp; Trails</title>
-    <sub-title lang="en">Project Leadfoot Gets a New Heart</sub-title>
-    <desc lang="en">Chris and Eric install a 600hp Ford 460 Big Block and Tremec TR4050 into Project Leadfoot.</desc>
+  <programme start="20261221043152 +0000" stop="20261221051106 +0000" channel="pluto-6400f731d200410008f9b339">
+    <title lang="en">Engine Masters</title>
+    <sub-title lang="en">Choosing Fuel: Which Barrel Is Right for You?</sub-title>
+    <desc lang="en">The guys study the pros and cons of running different types of fuel.</desc>
   </programme>
   <programme start="20261220225700 +0000" stop="20261220232300 +0000" channel="pluto-63b48016d9dd51000828fa37">
     <title lang="en">Dirt &amp; Trails</title>
@@ -1624,25 +1613,43 @@
     <sub-title lang="en">ZL1 Performance Upgrades You Can Feel…Track-Tested!</sub-title>
     <desc lang="en">Tommy and Marc upgrade their 2015 Camaro ZL1 with new brakes, coilovers, and tires for better track performance.</desc>
   </programme>
-  <programme start="20261220191925 +0000" stop="20261220200829 +0000" channel="pluto-66e0b4536ad04d0008fff4b2">
-    <title lang="en">Anthony Bourdain: Parts Unknown</title>
-    <sub-title lang="en">Jamaica</sub-title>
-    <desc lang="en">Tony travels to Jamaica and learns about music legend Bob Marley.</desc>
+  <programme start="20261221020700 +0000" stop="20261221023100 +0000" channel="pluto-63b48016d9dd51000828fa37">
+    <title lang="en">Trucks!</title>
+    <desc lang="en">Featuring how-to projects, truck events and the enthusiast's lifestyle.</desc>
   </programme>
-  <programme start="20261220200829 +0000" stop="20261220205735 +0000" channel="pluto-66e0b4536ad04d0008fff4b2">
-    <title lang="en">Anthony Bourdain: Parts Unknown</title>
-    <sub-title lang="en">Shanghai</sub-title>
-    <desc lang="en">Anthony Bourdain explores the vibrant, dynamic city of Shanghai.</desc>
+  <programme start="20261221023100 +0000" stop="20261221025500 +0000" channel="pluto-63b48016d9dd51000828fa37">
+    <title lang="en">Trucks!</title>
+    <desc lang="en">Featuring how-to projects, truck events and the enthusiast's lifestyle.</desc>
   </programme>
-  <programme start="20261220205735 +0000" stop="20261220214447 +0000" channel="pluto-66e0b4536ad04d0008fff4b2">
-    <title lang="en">Anthony Bourdain: Parts Unknown</title>
-    <sub-title lang="en">The Bronx</sub-title>
-    <desc lang="en">Tony explores the widely diverse cuisines and cultures found in the Bronx.</desc>
+  <programme start="20261221025500 +0000" stop="20261221031900 +0000" channel="pluto-63b48016d9dd51000828fa37">
+    <title lang="en">Trucks!</title>
+    <sub-title lang="en">Cheep Cherokee Part 5: Budget Stroker</sub-title>
+    <desc lang="en">Project Cheep Cherokee returns to get more power.</desc>
   </programme>
-  <programme start="20261220214447 +0000" stop="20261220223352 +0000" channel="pluto-66e0b4536ad04d0008fff4b2">
-    <title lang="en">Anthony Bourdain: Parts Unknown</title>
-    <sub-title lang="en">Paraguay</sub-title>
-    <desc lang="en">Tony enjoys Paraguay's rich culture and savory local dishes.</desc>
+  <programme start="20261221031900 +0000" stop="20261221034200 +0000" channel="pluto-63b48016d9dd51000828fa37">
+    <title lang="en">Trucks!</title>
+    <sub-title lang="en">Cheep Cherokee Part 6: Budget Stroker Reassembly</sub-title>
+    <desc lang="en">Project Cheep Cherokee is back in the shop so we can do a budget bore and stroke on our four liter straight six for more power; we'll show you how to create more displacement and let it breathe better by port matching the intake and cylinder head.</desc>
+  </programme>
+  <programme start="20261221034200 +0000" stop="20261221040600 +0000" channel="pluto-63b48016d9dd51000828fa37">
+    <title lang="en">Trucks!</title>
+    <sub-title lang="en">Cheep Cherokee Part 7: Short Arm to Long Arm Conversion</sub-title>
+    <desc lang="en">Converting the suspension on Project: Cheep Cherokee.</desc>
+  </programme>
+  <programme start="20261221040600 +0000" stop="20261221043100 +0000" channel="pluto-63b48016d9dd51000828fa37">
+    <title lang="en">Trucks!</title>
+    <sub-title lang="en">Cheep Cherokee: Final Payoff</sub-title>
+    <desc lang="en">The Cheep Cherokee is tested at Kentucky's Black Mountain Off Road Park to see what it can do.</desc>
+  </programme>
+  <programme start="20261221043100 +0000" stop="20261221050000 +0000" channel="pluto-63b48016d9dd51000828fa37">
+    <title lang="en">Music City Trucks</title>
+    <sub-title lang="en">Low-Fi S-10: The Hunt For A New Project</sub-title>
+    <desc lang="en">We introduce our Low-Fi S-10 project and look at the history of the Mini Truck Slam world.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221052700 +0000" channel="pluto-63b48016d9dd51000828fa37">
+    <title lang="en">Music City Trucks</title>
+    <sub-title lang="en">Low-Fi S-10: We Lay Frame</sub-title>
+    <desc lang="en">We tear into our Low-Fi S-10 project and the rear suspension is our focus.</desc>
   </programme>
   <programme start="20261220223352 +0000" stop="20261220232357 +0000" channel="pluto-66e0b4536ad04d0008fff4b2">
     <title lang="en">Stanley Tucci: Searching For Italy</title>
@@ -1669,18 +1676,20 @@
     <sub-title lang="en">Calabria</sub-title>
     <desc lang="en">Tucci discovers the history of both Calabria and his own family.</desc>
   </programme>
-  <programme start="20261220192800 +0000" stop="20261220202400 +0000" channel="pluto-656535fc2c46f30008870fae">
-    <title lang="en">Big Bear Diary</title>
-    <desc lang="en">The conflict between black bear mothers Jeannie and Katie continue as Jeannie besieges Katie's two cubs in a tree; Brown bear mother Blondie and her three cubs make the most of carrion washed up by the sea.</desc>
+  <programme start="20261221024420 +0000" stop="20261221033223 +0000" channel="pluto-66e0b4536ad04d0008fff4b2">
+    <title lang="en">Stanley Tucci: Searching For Italy</title>
+    <sub-title lang="en">Sardinia</sub-title>
+    <desc lang="en">Tucci visits Sardinia, known for its harsh terrain and culinary diversity.</desc>
   </programme>
-  <programme start="20261220202400 +0000" stop="20261220212400 +0000" channel="pluto-656535fc2c46f30008870fae">
-    <title lang="en">Big Bear Diary</title>
-    <desc lang="en">Brown bear mum Blondie and her cubs were last seen fleeing from a pack of wolves. Have they survived? Both the black and polar bear families have trouble with marauding males.</desc>
+  <programme start="20261221033223 +0000" stop="20261221042226 +0000" channel="pluto-66e0b4536ad04d0008fff4b2">
+    <title lang="en">Stanley Tucci: Searching For Italy</title>
+    <sub-title lang="en">Puglia</sub-title>
+    <desc lang="en">Tucci visits Puglia, a region famous for olive oil, durum wheat and more.</desc>
   </programme>
-  <programme start="20261220212400 +0000" stop="20261220222200 +0000" channel="pluto-656535fc2c46f30008870fae">
-    <title lang="en">Hidden India</title>
-    <sub-title lang="en">Lands of Change</sub-title>
-    <desc lang="en">Exploring the secrets behind India's abundance of wildlife and nature, with such a wide landscape and many living conditions.</desc>
+  <programme start="20261221042226 +0000" stop="20261221051228 +0000" channel="pluto-66e0b4536ad04d0008fff4b2">
+    <title lang="en">Stanley Tucci: Searching For Italy</title>
+    <sub-title lang="en">Liguria</sub-title>
+    <desc lang="en">Tucci visits one of the most famous regions of Italy, the Italian Riviera.</desc>
   </programme>
   <programme start="20261220222200 +0000" stop="20261220231800 +0000" channel="pluto-656535fc2c46f30008870fae">
     <title lang="en">Hidden India</title>
@@ -1700,24 +1709,23 @@
     <title lang="en">The Secret Life of Dogs</title>
     <desc lang="en">Martin Clunes delves into the world of man's best friend, the dog.</desc>
   </programme>
-  <programme start="20261220194300 +0000" stop="20261220202000 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
-    <title lang="en">Walking with Beasts</title>
-    <sub-title lang="en">Sabre Tooth</sub-title>
-    <desc lang="en">Revealing the exotic, oversized creatures that inhabited South America one million years ago, such as the deadly smilodon, the largest of all sabre tooth cats.</desc>
+  <programme start="20261221020800 +0000" stop="20261221030600 +0000" channel="pluto-656535fc2c46f30008870fae">
+    <title lang="en">The Secret Life of Dogs</title>
+    <desc lang="en">Martin Clunes delves into the world of man's best friend, the dog.</desc>
   </programme>
-  <programme start="20261220202000 +0000" stop="20261220205400 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
-    <title lang="en">Walking with Beasts</title>
-    <sub-title lang="en">Mammoth Journey</sub-title>
-    <desc lang="en">Looking at the depths of the Ice Age, following a group of mammoths who have been forced to travel south with the advent of winter. On a dangerous journey across the Alps, many become trapped in bogs or fall victim to predators.</desc>
+  <programme start="20261221030600 +0000" stop="20261221040400 +0000" channel="pluto-656535fc2c46f30008870fae">
+    <title lang="en">The Secret Life of Dogs</title>
+    <desc lang="en">Martin Clunes delves into the world of man's best friend, the dog.</desc>
   </programme>
-  <programme start="20261220205400 +0000" stop="20261220215400 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
-    <title lang="en">Iceman: Mummy From the Stone Age</title>
-    <desc lang="en">The discovery of a 5,000-year-old male mummy in the Austrian Alps has enabled scientists to re-create a vanished world.</desc>
+  <programme start="20261221040400 +0000" stop="20261221043700 +0000" channel="pluto-656535fc2c46f30008870fae">
+    <title lang="en">Natural Mystery</title>
+    <sub-title lang="en">Cosmic Energy</sub-title>
+    <desc lang="en">Examining some of the world's most startling and enigmatic phenomena.</desc>
   </programme>
-  <programme start="20261220215400 +0000" stop="20261220225300 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
-    <title lang="en">Horizon</title>
-    <sub-title lang="en">The Day the Earth Melted</sub-title>
-    <desc lang="en">The earth split in India 66 million years ago in a disaster that may have caused the end of the dinosaurs.</desc>
+  <programme start="20261221043700 +0000" stop="20261221054400 +0000" channel="pluto-656535fc2c46f30008870fae">
+    <title lang="en">Seasonal Wonderlands</title>
+    <sub-title lang="en">New England</sub-title>
+    <desc lang="en">New England is the stage for the most incredible color change on earth, when the vivid greens of summer give way to the golds and reds of autumn.</desc>
   </programme>
   <programme start="20261220225300 +0000" stop="20261220235200 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
     <title lang="en">Horizon</title>
@@ -1734,20 +1742,24 @@
     <sub-title lang="en">Land of the Cave-Bear</sub-title>
     <desc lang="en">Alice ventures to the parts of the Northern Hemisphere hit the hardest by the cold - Europe and Siberia. High in the mountains of Transylvania, a cave sealed for thousands of years reveals grisly evidence of a fight to the death.</desc>
   </programme>
-  <programme start="20261220192900 +0000" stop="20261220203300 +0000" channel="pluto-640a64bd73e013000893d4e0">
-    <title lang="en">Nature</title>
-    <sub-title lang="en">Wild Shores of Patagonia</sub-title>
-    <desc lang="en">Killer whales snatch sea lion pups from shore, as penguins, maras and guanacos go about their business.</desc>
+  <programme start="20261221021000 +0000" stop="20261221031900 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
+    <title lang="en">Ice Age Giants</title>
+    <sub-title lang="en">Last of the Giants</sub-title>
+    <desc lang="en">Professor Alice Roberts journeys 40,000 years back in time on the trail of the great beasts of the ice age. This was the last time that giants like mammoths, woolly rhinos and sabre-toothed cats ruled our planet.</desc>
   </programme>
-  <programme start="20261220203300 +0000" stop="20261220213600 +0000" channel="pluto-640a64bd73e013000893d4e0">
-    <title lang="en">Nature</title>
-    <sub-title lang="en">Siberian Tiger Quest</sub-title>
-    <desc lang="en">Searching for elusive Siberian tigers in remote Russia.</desc>
+  <programme start="20261221031900 +0000" stop="20261221041700 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
+    <title lang="en">Natural World</title>
+    <sub-title lang="en">Ice Age Death Trap</sub-title>
+    <desc lang="en">For thousands of years, downtown LA hid an indiscriminate killer. In one of the most surprising wildlife crime stories in the world, 'Natural World' turns forensic detective to solve the mystery and unmask victims and killers.</desc>
   </programme>
-  <programme start="20261220213600 +0000" stop="20261220223600 +0000" channel="pluto-640a64bd73e013000893d4e0">
-    <title lang="en">Critical Kingdoms: Stories of Hope</title>
-    <sub-title lang="en">Indonesia</sub-title>
-    <desc lang="en">Indonesia leads Southeast Asia economically and boasts unmatched biodiversity, especially in its jungles; This blessing becomes a curse as rainforests face severe threats from ongoing deforestation, endangering the nation's natural wealth.</desc>
+  <programme start="20261221041700 +0000" stop="20261221045400 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
+    <title lang="en">The X-Creatures</title>
+    <sub-title lang="en">Yeti, Myths and Men</sub-title>
+    <desc lang="en">Chris Packham is out to determine whether the Himalayan Yeti and the Sumatran Orang Pendek exist.</desc>
+  </programme>
+  <programme start="20261221045400 +0000" stop="20261221055700 +0000" channel="pluto-673bf05ddaad7f0008ac7a5c">
+    <title lang="en">Attenborough and the Giant Dinosaur</title>
+    <desc lang="en">David Attenborough tells the story of the discovery and reconstruction in Argentina of the world's largest known dinosaur, a brand-new species of titanosaur. Measuring 37m long, it now holds the record as the biggest animal ever to walk the earth.</desc>
   </programme>
   <programme start="20261220223600 +0000" stop="20261220233200 +0000" channel="pluto-640a64bd73e013000893d4e0">
     <title lang="en">Critical Kingdoms: Stories of Hope</title>
@@ -1769,20 +1781,20 @@
     <sub-title lang="en">Kalahari: The Great Thirstland</sub-title>
     <desc lang="en">Life in the Kalahari Desert includes butterflies, termites, locusts, quelea birds and bullfrogs.</desc>
   </programme>
-  <programme start="20261220191300 +0000" stop="20261220201500 +0000" channel="pluto-66df8a29b25d2b0008fc5fe0">
-    <title lang="en">Chasing the Rains</title>
-    <sub-title lang="en">The Fickle River</sub-title>
-    <desc lang="en">In Samburu, matriarch Anastasia turns her elephant herd north after a local river dries up; cheetah mom Kuleta evades a crafty pack of hyenas in Naboisho; checking in on wild dog Phoenix and her new litter in Laikipia.</desc>
+  <programme start="20261221023900 +0000" stop="20261221034000 +0000" channel="pluto-640a64bd73e013000893d4e0">
+    <title lang="en">Nature</title>
+    <sub-title lang="en">Kalahari: The Flooded Desert</sub-title>
+    <desc lang="en">The Kalahari Desert's Okavango Delta from the point of view of crocodiles and eagles.</desc>
   </programme>
-  <programme start="20261220201500 +0000" stop="20261220211500 +0000" channel="pluto-66df8a29b25d2b0008fc5fe0">
-    <title lang="en">Wild Rockies</title>
-    <sub-title lang="en">The Borderlands</sub-title>
-    <desc lang="en">Elk and moose live beside bears and wolves where the mountains cross international borders.</desc>
+  <programme start="20261221034000 +0000" stop="20261221044500 +0000" channel="pluto-640a64bd73e013000893d4e0">
+    <title lang="en">Nature</title>
+    <sub-title lang="en">Kalahari: Wilderness Without Water</sub-title>
+    <desc lang="en">An examination of the diverse plants and animals that have adapted to the harsh environment of the Kalahari Desert in South Africa.</desc>
   </programme>
-  <programme start="20261220211500 +0000" stop="20261220221500 +0000" channel="pluto-66df8a29b25d2b0008fc5fe0">
-    <title lang="en">Arctic Secrets</title>
-    <sub-title lang="en">Fall on the Tundra</sub-title>
-    <desc lang="en">The people of Nunavik prepare for the coming winter.</desc>
+  <programme start="20261221044500 +0000" stop="20261221054800 +0000" channel="pluto-640a64bd73e013000893d4e0">
+    <title lang="en">Nature</title>
+    <sub-title lang="en">Birds of the Gods</sub-title>
+    <desc lang="en">Scientists search for the bird of paradise in the New Guinea rain forest; host David Attenborough.</desc>
   </programme>
   <programme start="20261220221500 +0000" stop="20261220231500 +0000" channel="pluto-66df8a29b25d2b0008fc5fe0">
     <title lang="en">Arctic Secrets</title>
@@ -1803,17 +1815,20 @@
     <sub-title lang="en">Wild Peruvian Coast</sub-title>
     <desc lang="en">Bears and pumas fight it out for survival in the Andes' foggy foothills; Rainforests cover over half of Peru, and different ecosystems occupy the Great Andes Mountain range.</desc>
   </programme>
-  <programme start="20261220195900 +0000" stop="20261220205900 +0000" channel="pluto-5812bd9f249444e05d09cc4e">
-    <title lang="en">Glistening Forest Stream</title>
-    <desc lang="en">The combination of sunlight, redwoods, crystal clear flowing water, and a lush green forest combine to create a nature experience in this scene from Muir Woods, CA.</desc>
+  <programme start="20261221022100 +0000" stop="20261221032100 +0000" channel="pluto-66df8a29b25d2b0008fc5fe0">
+    <title lang="en">Wild Peru: Andes Battleground</title>
+    <sub-title lang="en">Welcome to the Jungle</sub-title>
+    <desc lang="en">The scenery and wildlife may be breathtaking, but this rainforest is a battleground. Enter Madre de Dios's vast jungle, one of Earth's most biodiverse places.</desc>
   </programme>
-  <programme start="20261220205900 +0000" stop="20261220215900 +0000" channel="pluto-5812bd9f249444e05d09cc4e">
-    <title lang="en">Nature's Beauty: World of Relaxation</title>
-    <desc lang="en">A seamless, graciously flowing mix of several Nature Relaxation shorter length productions, designed to keep you in a state of complete relaxation from start to finish; transitioning you from golden sunsets to snowy mountaintops.</desc>
+  <programme start="20261221032100 +0000" stop="20261221042300 +0000" channel="pluto-66df8a29b25d2b0008fc5fe0">
+    <title lang="en">Chasing the Rains</title>
+    <sub-title lang="en">The Fickle River</sub-title>
+    <desc lang="en">In Samburu, matriarch Anastasia turns her elephant herd north after a local river dries up; cheetah mom Kuleta evades a crafty pack of hyenas in Naboisho; checking in on wild dog Phoenix and her new litter in Laikipia.</desc>
   </programme>
-  <programme start="20261220215900 +0000" stop="20261220225900 +0000" channel="pluto-5812bd9f249444e05d09cc4e">
-    <title lang="en">Lush Vineyards: Portugal</title>
-    <desc lang="en">The jaw-droppingly beautiful Douro Valley, Portugal's most scenic wine regions.</desc>
+  <programme start="20261221042300 +0000" stop="20261221052300 +0000" channel="pluto-66df8a29b25d2b0008fc5fe0">
+    <title lang="en">Wild Rockies</title>
+    <sub-title lang="en">The Borderlands</sub-title>
+    <desc lang="en">Elk and moose live beside bears and wolves where the mountains cross international borders.</desc>
   </programme>
   <programme start="20261220225900 +0000" stop="20261220235900 +0000" channel="pluto-5812bd9f249444e05d09cc4e">
     <title lang="en">Nature Relaxation Journey Part 1</title>
@@ -1831,13 +1846,17 @@
     <title lang="en">Underwater Wonders</title>
     <desc lang="en">Highlighting the abundant and varied flora and fauna that dwells underwater in several oceans around the world.</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="pluto-696998dfa2b623e8b20125a3">
-    <title lang="en">Zen Relaxation</title>
-    <desc lang="en">A mix of guitar, piano instrumentals to help you concentrate and feel relaxed.</desc>
+  <programme start="20261221025900 +0000" stop="20261221035900 +0000" channel="pluto-5812bd9f249444e05d09cc4e">
+    <title lang="en">Muriwai Beach: New Zealand</title>
+    <desc lang="en">Exploring the serene tranquility of Muriwai Beach in New Zealand and the beauty of its coastline.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="pluto-696998dfa2b623e8b20125a3">
-    <title lang="en">The Zen Home Spa</title>
-    <desc lang="en">Transform your room into an oasis of wellness with ZenLIFE's Home Spa.</desc>
+  <programme start="20261221035900 +0000" stop="20261221045900 +0000" channel="pluto-5812bd9f249444e05d09cc4e">
+    <title lang="en">Muriwai Beach: New Zealand</title>
+    <desc lang="en">Exploring the serene tranquility of Muriwai Beach in New Zealand and the beauty of its coastline.</desc>
+  </programme>
+  <programme start="20261221045900 +0000" stop="20261221055900 +0000" channel="pluto-5812bd9f249444e05d09cc4e">
+    <title lang="en">Ninety Mile Beach: New Zealand</title>
+    <desc lang="en">The almost never-ending paradise of one of New Zealand's most breathtaking beaches.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="pluto-696998dfa2b623e8b20125a3">
     <title lang="en">Golden Hour Ambiance</title>
@@ -1851,35 +1870,13 @@
     <title lang="en">Your Evening Zen</title>
     <desc lang="en">Music to help you wind down and de-stress at the end of your long workday.</desc>
   </programme>
-  <programme start="20261220193800 +0000" stop="20261220200900 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
-    <title lang="en">TPC That's My Pet</title>
-    <sub-title lang="en">Beagle</sub-title>
-    <desc lang="en">Did you know that Beagles were bred for hunting?</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-696998dfa2b623e8b20125a3">
+    <title lang="en">Soaring With the Night Sky</title>
+    <desc lang="en">Soothing narration in the beginning and a picture that darkens over time.</desc>
   </programme>
-  <programme start="20261220200900 +0000" stop="20261220204000 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
-    <title lang="en">TPC That's My Pet</title>
-    <sub-title lang="en">Psittacine Special</sub-title>
-    <desc lang="en">Did you know that cockatoos live for 60 years?</desc>
-  </programme>
-  <programme start="20261220204000 +0000" stop="20261220211100 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
-    <title lang="en">TPC That's My Pet</title>
-    <sub-title lang="en">Parrots</sub-title>
-    <desc lang="en">Did you know that it is much more practical to potty train a parrot than a dog?</desc>
-  </programme>
-  <programme start="20261220211100 +0000" stop="20261220214200 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
-    <title lang="en">TPC That's My Pet</title>
-    <sub-title lang="en">Hoot &amp; About</sub-title>
-    <desc lang="en">Owls have three eyelids to keep their eyes nice and clean.</desc>
-  </programme>
-  <programme start="20261220214200 +0000" stop="20261220221300 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
-    <title lang="en">TPC That's My Pet</title>
-    <sub-title lang="en">Otterly Cute</sub-title>
-    <desc lang="en">Explains that 90% of otters live off the coast of Alaska.</desc>
-  </programme>
-  <programme start="20261220221300 +0000" stop="20261220224400 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
-    <title lang="en">TPC That's My Pet</title>
-    <sub-title lang="en">Exotic Rodents</sub-title>
-    <desc lang="en">Guinea pigs don't sweat.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-696998dfa2b623e8b20125a3">
+    <title lang="en">Soaring With the Night Sky</title>
+    <desc lang="en">Soothing narration in the beginning and a picture that darkens over time.</desc>
   </programme>
   <programme start="20261220224400 +0000" stop="20261220231500 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
     <title lang="en">TPC That's My Pet</title>
@@ -1906,20 +1903,35 @@
     <sub-title lang="en">Funniest Pets of the Month ----- Ep. 3.4</sub-title>
     <desc lang="en">These pets won April '26. But after watching these clips, the real winner is you.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-664fd48894d5580008e45e7c">
-    <title lang="en">Dog Whisperer</title>
-    <sub-title lang="en">Killer in the Window</sub-title>
-    <desc lang="en">A dog with an abusive past fears men; a Border Collie mix refuses to leave his chair and is afraid of leashes.</desc>
+  <programme start="20261221022000 +0000" stop="20261221025200 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
+    <title lang="en">TPC That's My Pet</title>
+    <sub-title lang="en">Siberian Huskies</sub-title>
+    <desc lang="en">Huskies have a condition called Heterochromia, which means sometimes they will have one eye that's blue and one that's brown.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-664fd48894d5580008e45e7c">
-    <title lang="en">Dog Whisperer</title>
-    <sub-title lang="en">Bull-Whipped</sub-title>
-    <desc lang="en">Aggressive bulldog Hugo is sent to canine rehab; Crusty must overcome his dominance issues if he's ever going to enjoy walks.</desc>
+  <programme start="20261221025200 +0000" stop="20261221032400 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
+    <title lang="en">TPC That's My Pet</title>
+    <sub-title lang="en">Corgis</sub-title>
+    <desc lang="en">Most corgis don't have a tail due to evolution.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-664fd48894d5580008e45e7c">
-    <title lang="en">Dog Whisperer</title>
-    <sub-title lang="en">Why Dogs Fight</sub-title>
-    <desc lang="en">Two Jack Russell terriers, Ruby and Jinx, show how dogs communicate through energy and body language.</desc>
+  <programme start="20261221032400 +0000" stop="20261221035600 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
+    <title lang="en">TPC Theatre</title>
+    <sub-title lang="en">Welcome to Covenington Manor</sub-title>
+    <desc lang="en">Lord Covenington and Mr. Sniffles show their home for an afternoon of stories centered around their favorite pet friends.</desc>
+  </programme>
+  <programme start="20261221035600 +0000" stop="20261221042800 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
+    <title lang="en">TPC Theatre</title>
+    <sub-title lang="en">The Legend of Hank the Tank</sub-title>
+    <desc lang="en">Lord Covington shares the story of Hank the Tank.</desc>
+  </programme>
+  <programme start="20261221042800 +0000" stop="20261221050000 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
+    <title lang="en">We Heart Animals</title>
+    <sub-title lang="en">Size Smol</sub-title>
+    <desc lang="en">The cutest animals - just fun sized!</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053200 +0000" channel="pluto-5bb1ad55268cae539bcedb08">
+    <title lang="en">We Heart Animals</title>
+    <sub-title lang="en">AnimalSMR: Eating with Pets</sub-title>
+    <desc lang="en">Fun clips about animals doing cute things.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-664fd48894d5580008e45e7c">
     <title lang="en">Dog Whisperer</title>
@@ -1941,65 +1953,20 @@
     <sub-title lang="en">Hounded By Fear</sub-title>
     <desc lang="en">Cesar helps Melody and Tom, who is so terrified of dogs that he will even leave a job site if one is near, deal with their fears and anxieties.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-664fd48894d5580008e45e7c">
+    <title lang="en">Dog Whisperer</title>
+    <sub-title lang="en">Home-Wrecking Hounds</sub-title>
+    <desc lang="en">Cesar helps a newlywed couple whose dogs don't let them get close and another pair who met online and are nervous about introducing their dogs.</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-664fd48894d5580008e45e7c">
+    <title lang="en">Dog Whisperer</title>
+    <sub-title lang="en">High Anxiety</sub-title>
+    <desc lang="en">A Pointer mix is fixated on pine cones, while an Australian shepherd whines every time his owner switches on the vacuum cleaner.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Finding Answers</title>
-    <desc lang="en">Channel 2 Action News brings you local breaking news, Severe Weather Team 2 coverage and live events 24/7 from Metro Atlanta and North Georgia.</desc>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">All for America</title>
-    <desc lang="en">Channel 2 Action News brings you local breaking news, Severe Weather Team 2 coverage and live events 24/7 from Metro Atlanta and North Georgia.</desc>
-  </programme>
-  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Live Local News</title>
-    <desc lang="en">Channel 2 Action News brings you local breaking news, Severe Weather Team 2 coverage and live events 24/7 from Metro Atlanta and North Georgia.</desc>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Ask Clark: The High Cost of Living</title>
-    <desc lang="en">Channel 2 Action News brings you local breaking news, Severe Weather Team 2 coverage and live events 24/7 from Metro Atlanta and North Georgia.</desc>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="pluto-632b642933a6280007aaf265">
-    <title lang="en">Hot Topics</title>
-    <desc lang="en">Hosted by Heather Catlin, Hot Topics wraps up the week's most talked-about stories from across America.</desc>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-60f75919718aed0007250d7a">
-    <title lang="en">Latest Baltimore News &amp; Headlines</title>
-    <desc lang="en">Top stories in Baltimore.</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-60f75919718aed0007250d7a">
-    <title lang="en">Latest Baltimore News &amp; Headlines</title>
-    <desc lang="en">Top stories in Baltimore.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-60f75919718aed0007250d7a">
-    <title lang="en">Latest Baltimore News &amp; Headlines</title>
-    <desc lang="en">Top stories in Baltimore.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-664fd48894d5580008e45e7c">
+    <title lang="en">Dog Whisperer</title>
+    <sub-title lang="en">Tire Terrors</sub-title>
+    <desc lang="en">A blue heeler puts herself in danger chasing her owner's pickup truck; an American Eskimo/border collie mix won't walk; a golden retriever is aggressive.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-60f75919718aed0007250d7a">
     <title lang="en">WJZ News 6pm</title>
@@ -2021,17 +1988,21 @@
     <title lang="en">CBS News National</title>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5eb1afb21486df0007abc57c">
-    <title lang="en">Latest NorCal News &amp; Headlines</title>
-    <desc lang="en">CBS News Bay Area is hyper local news streaming 24/7... for free! It's the Bay Area's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-60f75919718aed0007250d7a">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5eb1afb21486df0007abc57c">
-    <title lang="en">Latest NorCal News &amp; Headlines</title>
-    <desc lang="en">CBS News Bay Area is hyper local news streaming 24/7... for free! It's the Bay Area's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
+  <programme start="20261221040000 +0000" stop="20261221043500 +0000" channel="pluto-60f75919718aed0007250d7a">
+    <title lang="en">WJZ News 11 p.m.</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5eb1afb21486df0007abc57c">
-    <title lang="en">Latest NorCal News &amp; Headlines</title>
-    <desc lang="en">CBS News Bay Area is hyper local news streaming 24/7... for free! It's the Bay Area's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
+  <programme start="20261221043500 +0000" stop="20261221050000 +0000" channel="pluto-60f75919718aed0007250d7a">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-60f75919718aed0007250d7a">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5eb1afb21486df0007abc57c">
     <title lang="en">Latest NorCal News &amp; Headlines</title>
@@ -2057,17 +2028,17 @@
     <title lang="en">CBS News Bay Area Evening Edition Weekend</title>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5eb1af2ad345340008fccd1e">
-    <title lang="en">Latest Boston News &amp; Headlines</title>
-    <desc lang="en">Top stories in Boston.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5eb1afb21486df0007abc57c">
+    <title lang="en">CBS News Bay Area Evening Edition Weekend</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5eb1af2ad345340008fccd1e">
-    <title lang="en">Latest Boston News &amp; Headlines</title>
-    <desc lang="en">Top stories in Boston.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5eb1afb21486df0007abc57c">
+    <title lang="en">Latest NorCal News &amp; Headlines</title>
+    <desc lang="en">CBS News Bay Area is hyper local news streaming 24/7... for free! It's the Bay Area's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5eb1af2ad345340008fccd1e">
-    <title lang="en">Latest Boston News &amp; Headlines</title>
-    <desc lang="en">Top stories in Boston.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5eb1afb21486df0007abc57c">
+    <title lang="en">Latest NorCal News &amp; Headlines</title>
+    <desc lang="en">CBS News Bay Area is hyper local news streaming 24/7... for free! It's the Bay Area's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5eb1af2ad345340008fccd1e">
     <title lang="en">Latest Boston News &amp; Headlines</title>
@@ -2093,61 +2064,21 @@
     <title lang="en">Latest Boston News &amp; Headlines</title>
     <desc lang="en">Top stories in Boston.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Finding Answers</title>
-    <desc lang="en">A show investigating and exposing scams and rip-offs.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5eb1af2ad345340008fccd1e">
+    <title lang="en">Latest Boston News &amp; Headlines</title>
+    <desc lang="en">Top stories in Boston.</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-5eb1af2ad345340008fccd1e">
+    <title lang="en">WBZ News Weekend 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Hot Topics</title>
-    <desc lang="en">Channel 9 Eyewitness News brings you local breaking news, Severe Weather Team 9 Coverage, and live events 24/7 from across the Carolinas.</desc>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-5eb1af2ad345340008fccd1e">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
   </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Live Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Live Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Live Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Ask Clark: The High Cost of Living</title>
-    <desc lang="en">Channel 9 Eyewitness News brings you local breaking news, Severe Weather Team 9 Coverage, and live events 24/7 from across the Carolinas.</desc>
-  </programme>
-  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="pluto-632b648c08cd050007d94114">
-    <title lang="en">Latest Local News</title>
-    <desc lang="en">Newscast covering important local topics and events.</desc>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5eb1aeb2fd4b8a00076c2047">
-    <title lang="en">Latest Chicago News &amp; Headlines</title>
-    <desc lang="en">Top stories in Chicago.</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5eb1aeb2fd4b8a00076c2047">
-    <title lang="en">Latest Chicago News &amp; Headlines</title>
-    <desc lang="en">Top stories in Chicago.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5eb1aeb2fd4b8a00076c2047">
-    <title lang="en">Latest Chicago News &amp; Headlines</title>
-    <desc lang="en">Top stories in Chicago.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5eb1af2ad345340008fccd1e">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5eb1aeb2fd4b8a00076c2047">
     <title lang="en">CBS News National</title>
@@ -2169,17 +2100,21 @@
     <title lang="en">CBS News National</title>
     <desc lang="en">National and World News.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5eb1b12146cba40007aa7e5d">
-    <title lang="en">Latest Colorado News &amp; Headlines</title>
-    <desc lang="en">Top stories in Colorado.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5eb1aeb2fd4b8a00076c2047">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5eb1b12146cba40007aa7e5d">
-    <title lang="en">Latest Colorado News &amp; Headlines</title>
-    <desc lang="en">Top stories in Colorado.</desc>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-5eb1aeb2fd4b8a00076c2047">
+    <title lang="en">CBS News Chicago Weekends 10 PM</title>
+    <desc lang="en">CBS News Chicago is hyper local news streaming 24/7...for free! It's Chicago's place to get top stories, breaking news, weather, traffic and more.  Check us out.  We're always on.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5eb1b12146cba40007aa7e5d">
-    <title lang="en">Latest Colorado News &amp; Headlines</title>
-    <desc lang="en">Top stories in Colorado.</desc>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-5eb1aeb2fd4b8a00076c2047">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5eb1aeb2fd4b8a00076c2047">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5eb1b12146cba40007aa7e5d">
     <title lang="en">Latest Colorado News &amp; Headlines</title>
@@ -2197,17 +2132,17 @@
     <title lang="en">Latest Colorado News &amp; Headlines</title>
     <desc lang="en">Top stories in Colorado.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-634f2610d5023700078f7dee">
-    <title lang="en">Latest Detroit News &amp; Headlines</title>
-    <desc lang="en">Latest Detroit News and Headlines.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5eb1b12146cba40007aa7e5d">
+    <title lang="en">Latest Colorado News &amp; Headlines</title>
+    <desc lang="en">Top stories in Colorado.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-634f2610d5023700078f7dee">
-    <title lang="en">Latest Detroit News &amp; Headlines</title>
-    <desc lang="en">Latest Detroit News and Headlines.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5eb1b12146cba40007aa7e5d">
+    <title lang="en">Latest Colorado News &amp; Headlines</title>
+    <desc lang="en">Top stories in Colorado.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-634f2610d5023700078f7dee">
-    <title lang="en">Latest Detroit News &amp; Headlines</title>
-    <desc lang="en">Latest Detroit News and Headlines.</desc>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-5eb1b12146cba40007aa7e5d">
+    <title lang="en">CBS News Colorado 10pm Sunday</title>
+    <desc lang="en">CBS News Colorado is hyper local news streaming 24/7... for free! It's Colorado’s place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-634f2610d5023700078f7dee">
     <title lang="en">Latest Detroit News &amp; Headlines</title>
@@ -2237,17 +2172,29 @@
     <title lang="en">CBS News Detroit Weekend 6:30pm</title>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5dc481cda1d430000948a1b4">
-    <title lang="en">Latest Los Angeles News &amp; Headlines</title>
-    <desc lang="en">Top stories in Los Angeles.</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-634f2610d5023700078f7dee">
+    <title lang="en">CBS News Detroit Weekend 6:30pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5dc481cda1d430000948a1b4">
-    <title lang="en">Latest Los Angeles News &amp; Headlines</title>
-    <desc lang="en">Top stories in Los Angeles.</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-634f2610d5023700078f7dee">
+    <title lang="en">CBS News Detroit Weekend 6:30pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5dc481cda1d430000948a1b4">
-    <title lang="en">Latest Los Angeles News &amp; Headlines</title>
-    <desc lang="en">Top stories in Los Angeles.</desc>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-634f2610d5023700078f7dee">
+    <title lang="en">CBS News Detroit Weekend 6:30pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-634f2610d5023700078f7dee">
+    <title lang="en">CBS News Detroit Weekend 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-634f2610d5023700078f7dee">
+    <title lang="en">CBS News Detroit Weekend 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-634f2610d5023700078f7dee">
+    <title lang="en">CBS News Detroit Weekend 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-5dc481cda1d430000948a1b4">
     <title lang="en">Latest Los Angeles News &amp; Headlines</title>
@@ -2265,17 +2212,21 @@
     <title lang="en">CBS News Los Angeles Weekend 6pm</title>
     <desc lang="en">CBS News Los Angeles is hyper local news streaming 24/7... for free! It's SoCal's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-60fb299b79498900070b29e0">
-    <title lang="en">Latest Miami News &amp; Headlines</title>
-    <desc lang="en">Top stories in Miami.</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-5dc481cda1d430000948a1b4">
+    <title lang="en">CBS News Los Angeles 6pm</title>
+    <desc lang="en">CBS News Los Angeles is hyper local news streaming 24/7... for free! It's SoCal's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220223000 +0000" channel="pluto-60fb299b79498900070b29e0">
-    <title lang="en">Miami Dolphins 5th Quarter</title>
-    <desc lang="en">CBS News Miami is hyper local news streaming 24/7... for free! It’s South Florida’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5dc481cda1d430000948a1b4">
+    <title lang="en">Latest Los Angeles News &amp; Headlines</title>
+    <desc lang="en">Top stories in Los Angeles.</desc>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="pluto-60fb299b79498900070b29e0">
-    <title lang="en">Latest Miami News &amp; Headlines</title>
-    <desc lang="en">Top stories in Miami.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5dc481cda1d430000948a1b4">
+    <title lang="en">CBS News Los Angeles Weekend 8 PM</title>
+    <desc lang="en">CBS News Los Angeles is hyper local news streaming 24/7... for free! It's SoCal's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5dc481cda1d430000948a1b4">
+    <title lang="en">CBS News Los Angeles Weekend 9 PM</title>
+    <desc lang="en">CBS News Los Angeles is hyper local news streaming 24/7... for free! It's SoCal's place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-60fb299b79498900070b29e0">
     <title lang="en">Latest Miami News &amp; Headlines</title>
@@ -2305,17 +2256,29 @@
     <title lang="en">CBS News Miami 6:30 PM</title>
     <desc lang="en">CBS News Miami is hyper local news streaming 24/7... for free! It’s South Florida’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5eb1b0bf2240d8000732a09c">
-    <title lang="en">Latest Minnesota News &amp; Headlines</title>
-    <desc lang="en">Top stories in Minnesota.</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-60fb299b79498900070b29e0">
+    <title lang="en">CBS News Miami 6:30 PM</title>
+    <desc lang="en">CBS News Miami is hyper local news streaming 24/7... for free! It’s South Florida’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5eb1b0bf2240d8000732a09c">
-    <title lang="en">Latest Minnesota News &amp; Headlines</title>
-    <desc lang="en">Top stories in Minnesota.</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-60fb299b79498900070b29e0">
+    <title lang="en">CBS News Miami 6:30 PM</title>
+    <desc lang="en">CBS News Miami is hyper local news streaming 24/7... for free! It’s South Florida’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5eb1b0bf2240d8000732a09c">
-    <title lang="en">Latest Minnesota News &amp; Headlines</title>
-    <desc lang="en">Top stories in Minnesota.</desc>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-60fb299b79498900070b29e0">
+    <title lang="en">CBS News Miami 6:30 PM</title>
+    <desc lang="en">CBS News Miami is hyper local news streaming 24/7... for free! It’s South Florida’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-60fb299b79498900070b29e0">
+    <title lang="en">CBS News Miami 6:30 PM</title>
+    <desc lang="en">CBS News Miami is hyper local news streaming 24/7... for free! It’s South Florida’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-60fb299b79498900070b29e0">
+    <title lang="en">CBS News Miami 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-60fb299b79498900070b29e0">
+    <title lang="en">Hard Rock Bets Sports Overtime</title>
+    <desc lang="en">CBS News Miami is hyper local news streaming 24/7... for free! It’s South Florida’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5eb1b0bf2240d8000732a09c">
     <title lang="en">Latest Minnesota News &amp; Headlines</title>
@@ -2337,17 +2300,17 @@
     <title lang="en">CBS News National</title>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5dc48170e280c80009a861ab">
-    <title lang="en">Latest New York News &amp; Headlines</title>
-    <desc lang="en">Top stories in New York.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5eb1b0bf2240d8000732a09c">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5dc48170e280c80009a861ab">
-    <title lang="en">Latest New York News &amp; Headlines</title>
-    <desc lang="en">Top stories in New York.</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5eb1b0bf2240d8000732a09c">
+    <title lang="en">WCCO News at 10pm</title>
+    <desc lang="en">Local and regional news.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5dc48170e280c80009a861ab">
-    <title lang="en">Latest New York News &amp; Headlines</title>
-    <desc lang="en">Top stories in New York.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5eb1b0bf2240d8000732a09c">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5dc48170e280c80009a861ab">
     <title lang="en">Latest New York News &amp; Headlines</title>
@@ -2377,33 +2340,21 @@
     <title lang="en">Latest New York News &amp; Headlines</title>
     <desc lang="en">Top stories in New York.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
-    <title lang="en">Revealed</title>
-    <sub-title lang="en">The Hamburger</sub-title>
-    <desc lang="en">Taking viewers on an immersive journey through icons of the New York tri-state area: follow as we uncover the fascinating history behind the places and things that make New York, New Jersey and Connecticut what they're known for.</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-5dc48170e280c80009a861ab">
+    <title lang="en">Latest New York News &amp; Headlines</title>
+    <desc lang="en">Top stories in New York.</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
-    <title lang="en">Revealed</title>
-    <sub-title lang="en">Diners</sub-title>
-    <desc lang="en">Taking viewers on an immersive journey through icons of the New York tri-state area: follow as we uncover the fascinating history behind the places and things that make New York, New Jersey and Connecticut what they're known for.</desc>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-5dc48170e280c80009a861ab">
+    <title lang="en">CBS News New York Weekend 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
-    <title lang="en">Rockettes: Kicking Off a New Century</title>
-    <desc lang="en">The Rockettes take us behind the curtain at Radio City Music Hall to see how they make all that Holiday Magic.</desc>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-5dc48170e280c80009a861ab">
+    <title lang="en">Jets Late Night</title>
+    <desc lang="en">Jets Late Night - 10/29/2023.</desc>
   </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
-    <title lang="en">Revealed</title>
-    <sub-title lang="en">Holiday Windows</sub-title>
-    <desc lang="en">Step into the magical world of New York City's holiday window displays, a cherished tradition since 1883.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
-    <title lang="en">Be Well</title>
-    <desc lang="en">On this special episode of Be Well we are going behind the scenes with the Radio City Rockettes!</desc>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
-    <title lang="en">Road Trip: Close to Home</title>
-    <sub-title lang="en">Gingerbread NYC &amp; Pinball</sub-title>
-    <desc lang="en">On Road Trip: Close to Home, we show you the best places to visit and what to do in the NY, NJ and CT area.</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-5dc48170e280c80009a861ab">
+    <title lang="en">Latest New York News &amp; Headlines</title>
+    <desc lang="en">Top stories in New York.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
     <title lang="en">Revealed</title>
@@ -2440,73 +2391,35 @@
     <sub-title lang="en">N.Y. Rangers</sub-title>
     <desc lang="en">Revealed uncovers the history behind the places and things that make NY, NJ and CT what they're known for.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
+    <title lang="en">Revealed</title>
+    <sub-title lang="en">NY Knicks</sub-title>
+    <desc lang="en">Taking viewers on an immersive journey through icons of the New York tri-state area: follow as we uncover the fascinating history behind the places and things that make New York, New Jersey and Connecticut what they're known for.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Live Local News</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
+    <title lang="en">Crime Files</title>
+    <sub-title lang="en">Sex, Lies &amp; Terror: Sarah Lawrence</sub-title>
+    <desc lang="en">A man moved into his daughter's dorm room and manipulated several students into a destructive cult-like group.</desc>
   </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
+    <title lang="en">Crime Files</title>
+    <sub-title lang="en">Sex, Lies &amp; Terror: Larry Ray Tapes</sub-title>
+    <desc lang="en">An exclusive jailhouse interview with Larry Ray convicted in the Sarah Lawrence College Sex Trafficking ring.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
+    <title lang="en">Haunted Tri-State</title>
+    <sub-title lang="en">Tuttle House</sub-title>
+    <desc lang="en">An estate said to be hunted, where investigators confront echoes of the past.</desc>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
+    <title lang="en">Haunted Tri-State</title>
+    <sub-title lang="en">Haunted Objects Museum</sub-title>
+    <desc lang="en">Kristie visits a Paranormal Museum to experience a collection of haunted objects like a spirited wedding dress.</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
-  </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
-  </programme>
-  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
-  </programme>
-  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="pluto-632b6233822bbc000748fd81">
-    <title lang="en">Local News Replay</title>
-    <desc lang="en">Coverage of important local topics and events.</desc>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
-    <title lang="en">Poconos Mountain Magazine</title>
-    <desc lang="en">Jim gives a tour of the new and improved PoconoMountains.com. Brianna goes snowshoeing with Naturfi. Brianna also features the Pocono Mountains United Way's Miracle Meals program. Finally, Christina Luna experiences Skirmish Paintball!</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
-    <title lang="en">Health Watch</title>
-    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
-    <title lang="en">Heart In The House</title>
-    <desc lang="en">Heart in the House highlights the essential support Ronald McDonald House chapters provide to families across the Greater Philadelphia Region, New Jersey, and Delaware.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
-    <title lang="en">In Your Corner Podcast</title>
-    <desc lang="en">Dedicated to finding solutions to help better manage money, spot the latest scams, and understand consumer rights.</desc>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
-    <title lang="en">Community Heart</title>
-    <desc lang="en">Community Heart - 4/01/2023.</desc>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-5fff49cfb5cd4f0007c2b0dc">
+    <title lang="en">Haunted Tri-State</title>
+    <sub-title lang="en">Haunted Objects Museum</sub-title>
+    <desc lang="en">Kristie visits a Paranormal Museum to experience a collection of haunted objects like a spirited wedding dress.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
     <title lang="en">Jersey Pulse</title>
@@ -2536,21 +2449,29 @@
     <title lang="en">CBS Philadelphia at 6:30 PM</title>
     <desc lang="en">Stay informed with the latest news and headlines.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
-    <title lang="en">Best of KDKA Kitchen</title>
-    <desc lang="en">CBS News Pittsburgh is hyper local news streaming 24/7... for free! It's Western Pennsylvania’s place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on.</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
+    <title lang="en">CBS Philadelphia at 6:30 PM</title>
+    <desc lang="en">Stay informed with the latest news and headlines.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
-    <title lang="en">Fan N'ation</title>
-    <desc lang="en">Fan N'ation - 08/18/2024.</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
+    <title lang="en">CBS Philadelphia at 6:30 PM</title>
+    <desc lang="en">Stay informed with the latest news and headlines.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
-    <title lang="en">KD Quiz</title>
-    <desc lang="en">KD Quiz - 03/04/2024.</desc>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
+    <title lang="en">CBS Philadelphia at 6:30 PM</title>
+    <desc lang="en">Stay informed with the latest news and headlines.</desc>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
-    <title lang="en">Hometown High Q Classics</title>
-    <desc lang="en">Multiple academic quiz bowl competitions from nearly 20 years of KDKA archives.</desc>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
+    <title lang="en">CBS News Philadelphia Weekend 11 PM</title>
+    <desc lang="en">CBS News Philadelphia is hyper local news streaming 24/7… for free! It’s the Delaware Valley’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
+    <title lang="en">CBS News Philadelphia Sports Zone</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-5eb1b05ea168cc000767ba67">
+    <title lang="en">CBS News Philadelphia Weekend 11 PM</title>
+    <desc lang="en">CBS News Philadelphia is hyper local news streaming 24/7… for free! It’s the Delaware Valley’s place to get top stories, breaking news, weather, traffic and more. Check us out. We’re always on.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
     <title lang="en">Talk Pittsburgh</title>
@@ -2576,21 +2497,25 @@
     <title lang="en">Fan N'ation</title>
     <desc lang="en">Fan N'ation - 08/18/2024.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
-    <title lang="en">GoodDay Faves</title>
-    <desc lang="en">Our favorite moments from "Good Day Today."</desc>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
+    <title lang="en">KDKA News Weekend 10pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
-    <title lang="en">What's in Season With Michael Marks</title>
-    <desc lang="en">Produce man Michael Marks discusses everything one needs to know to get the best fruits and veggies, from fun ways to get children to eat their vegetables to how to properly store produce.</desc>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
+    <title lang="en">KDKA's Nightly Sports Call on CBS News Pittsburgh</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
-    <title lang="en">Health Watch on CBS News Sacramento</title>
-    <desc lang="en">Medical and wellness segment.</desc>
+  <programme start="20261221040000 +0000" stop="20261221043500 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
+    <title lang="en">KDKA News Weekend 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
-    <title lang="en">Your Stories From Your Community Reporters</title>
-    <desc lang="en">CBS News Sacramento is hyper local news streaming 24/7...for free! It's the Sacramento, Stockton and Modesto areas place to get top stories, breaking news, weather, traffic and more.  Check us out.  We're always on.</desc>
+  <programme start="20261221043500 +0000" stop="20261221050000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
+    <title lang="en">KDKA News Weekend 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-5eb1b17aa5277e00083f6521">
+    <title lang="en">KDKA News Weekend 11pm</title>
+    <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
     <title lang="en">Your Stories From Your Community Reporters</title>
@@ -2612,25 +2537,21 @@
     <title lang="en">What's in Season With Michael Marks</title>
     <desc lang="en">Produce man Michael Marks discusses everything one needs to know to get the best fruits and veggies, from fun ways to get children to eat their vegetables to how to properly store produce.</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
-    <title lang="en">CBS News Texas Weekend 7am</title>
-    <desc lang="en">CBS News Texas is hyper local news streaming 24/7...for free! It's North Texas' place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on</desc>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
+    <title lang="en">Health Watch on CBS News Sacramento</title>
+    <desc lang="en">Medical and wellness segment.</desc>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
-    <title lang="en">CBS News Texas Weekend 7am</title>
-    <desc lang="en">CBS News Texas is hyper local news streaming 24/7...for free! It's North Texas' place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on</desc>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
+    <title lang="en">Your Community Stories From Your Reporters</title>
+    <desc lang="en">Community stories from local reporters covering stories from the Sierra to the Valley.</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
-    <title lang="en">CBS News Texas Weekend 7am</title>
-    <desc lang="en">CBS News Texas is hyper local news streaming 24/7...for free! It's North Texas' place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on</desc>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
   </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
-    <title lang="en">CBS News Texas Weekend 7am</title>
-    <desc lang="en">CBS News Texas is hyper local news streaming 24/7...for free! It's North Texas' place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
-    <title lang="en">Uniting for Good: A Good News Unit Special</title>
-    <desc lang="en">CBS News Texas is hyper local news streaming 24/7...for free! It's North Texas' place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on</desc>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="pluto-60cb6df2b2ad610008cd5bea">
+    <title lang="en">CBS News National</title>
+    <desc lang="en">National and World News.</desc>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
     <title lang="en">Latest Texas News &amp; Headlines</title>
@@ -2651,5 +2572,25 @@
   <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
     <title lang="en">CBS News Texas 5:30pm</title>
     <desc lang="en">CBS News Texas 5:30pm - 08/11/2024.</desc>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
+    <title lang="en">CBS News Texas 5:30pm</title>
+    <desc lang="en">CBS News Texas 5:30pm - 08/11/2024.</desc>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
+    <title lang="en">CBS News Texas 5:30pm</title>
+    <desc lang="en">CBS News Texas 5:30pm - 08/11/2024.</desc>
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
+    <title lang="en">CBS News Texas 5:30pm</title>
+    <desc lang="en">CBS News Texas 5:30pm - 08/11/2024.</desc>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
+    <title lang="en">CBS News Texas Weekend 10 PM</title>
+    <desc lang="en">CBS News Texas is hyper local news streaming 24/7...for free! It's North Texas' place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="pluto-5eceb0d4065c240007688ec6">
+    <title lang="en">CBS News Texas Weekend 10 PM</title>
+    <desc lang="en">CBS News Texas is hyper local news streaming 24/7...for free! It's North Texas' place to get top stories, breaking news, weather, traffic and more. Check us out. We're always on</desc>
   </programme>
 </tv>
